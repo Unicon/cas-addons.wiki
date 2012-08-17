@@ -42,7 +42,7 @@
 
 ```xml
 <bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" 
-          init method="load">
+          init-method="load">
           <constructor-arg index="0" value="file:/opt/cas/servicesRegistry.conf"/>
 </bean>
 ```
