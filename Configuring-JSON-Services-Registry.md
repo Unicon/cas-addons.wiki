@@ -46,3 +46,40 @@
           <constructor-arg index="0" value="file:/opt/cas/servicesRegistry.conf"/>
 </bean>
 ```
+
+* (Optional) To add change notification support:
+
+```xml
+<bean id="serviceRegistryConfigFileChangedEvent" class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier">
+  <constructor-arg index="0" value="file:/opt/cas/servicesRegistry.conf"/>
+</bean>
+
+<bean id="quartzServiceRegistryConfigJob" class="org.springframework.scheduling.quartz.MethodInvokingJobDetailFactoryBean">
+  <property name="targetObject" ref="serviceRegistryConfigFileChangedEvent" />
+  <property name="targetMethod" value="notifyOfTheResourceChangeEventIfNecessary" />
+</bean>
+
+<bean id="triggerQuartzServiceRegistryConfigJob" class="org.springframework.scheduling.quartz.SimpleTriggerBean">
+  <property name="jobDetail" ref="quartzServiceRegistryConfigJob" />
+  <property name="startDelay" value="5000" />
+  <property name="repeatInterval" value="15000" />
+</bean>
+
+<bean class="org.springframework.scheduling.quartz.SchedulerFactoryBean">
+  <property name="jobDetails">
+    <list>
+      <ref bean="quartzServiceRegistryConfigJob" />
+    </list>
+  </property>
+  <property name="triggers">
+    <list>
+      <ref bean="triggerQuartzServiceRegistryConfigJob" />
+    </list>
+  </property>
+</bean>
+
+<bean class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryResourceChangedEventListener">
+  <constructor-arg index="0" ref="servicesManager"/>
+</bean>
+
+```
