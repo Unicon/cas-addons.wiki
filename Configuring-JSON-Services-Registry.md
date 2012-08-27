@@ -65,6 +65,7 @@
 
     <bean class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryResourceChangedEventListener">
           <constructor-arg index="0" ref="servicesManager"/>
+          <constructor-arg index="1" value="file:/opt/cas/servicesRegistry.conf"/>
     </bean>
 
     <task:scheduler id="springScheduler" pool-size="3"/>
