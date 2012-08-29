@@ -45,7 +45,7 @@
 </bean>
 ```
 
-* (Optional) To add change notification support:
+* To add change notification support:
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -58,18 +58,15 @@
                            http://www.springframework.org/schema/task/spring-task.xsd">
 
 
-    <bean id="serviceRegistryConfigFileChangedEventNotifier"
-          class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier">
-          <constructor-arg index="0" value="file:/opt/cas/servicesRegistry.conf"/>
-    </bean>
+    <bean id="reloadadableServicesManagerSupressionAspect" class="net.unicon.cas.addons.serviceregistry.ReloadableServicesManagerSuppressionAspect"/>
 
-    <bean class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryResourceChangedEventListener">
-          <constructor-arg index="0" ref="servicesManager"/>
-          <constructor-arg index="1" value="file:/opt/cas/servicesRegistry.conf"/>
-    </bean>
+    <bean id="registeredServicesChangeDetectingEventNotifier"
+          class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
+          c:watchedResource="file:/opt/cas/unicon/servicesRegistry.conf"/>
 
     <task:scheduler id="springScheduler" pool-size="3"/>
-    <task:scheduled-tasks scheduler="springScheduler">
-        <task:scheduled ref="serviceRegistryConfigFileChangedEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="5000"/>
+
+    <task:scheduled-tasks scheduler="springScheduler">        
+        <task:scheduled ref="registeredServicesChangeDetectingEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="5000"/>
     </task:scheduled-tasks>
 ```
