@@ -1,4 +1,4 @@
-This an authentication handler implementation that uses Stormpath to validate the login sequence. Precently, the authentication handler uses basic authentication through REST calls to the Stormpath account store on the cloud. 
+This an authentication handler implementation that uses Stormpath to validate the login sequence. Presently, the authentication handler uses basic authentication through REST calls to the Stormpath account store on the cloud. 
 
 Example:
 ```xml
