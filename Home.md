@@ -1,6 +1,7 @@
 ### Welcome to the cas-addons wiki!
 
-The following wiki pages are available:
+The following topics are discussed briefly:
+
 * [Configuring JSON Service Registry](wiki/Configuring-JSON-Services-Registry)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
 * [Configuring Stormpath Authentication Handler](wiki/Configuring-Stormpath-Authentication-Handler)
