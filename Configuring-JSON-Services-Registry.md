@@ -58,7 +58,7 @@
                            http://www.springframework.org/schema/task/spring-task.xsd">
 
 
-    <bean id="reloadadableServicesManagerSupressionAspect" class="net.unicon.cas.addons.serviceregistry.ReloadableServicesManagerSuppressionAspect"/>
+    <bean id="reloadableServicesManagerSupressionAspect" class="net.unicon.cas.addons.serviceregistry.ReloadableServicesManagerSuppressionAspect"/>
 
     <bean id="registeredServicesChangeDetectingEventNotifier"
           class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
