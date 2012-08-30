@@ -25,3 +25,5 @@ After having declared the cas-addon dependency in your `pom.xml` file, adjust yo
         p:argumentExtractor-ref="casArgumentExtractor"
         p:successView="jsonSucessView"/>
 ```
+
+On the client side, if you wish to validate the JSON response through a Java Servlet filter, use the `Cas20ServiceTicketJsonValidationFilter` class which supports all the usual parameters as would normal CAS client validation filters. 
