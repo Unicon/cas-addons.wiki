@@ -5,4 +5,3 @@ The following wiki pages are available:
 * [Configuring JSON Validation Response](Configuring-JSON-Validation-Response)
 * [Configuring Stormpath Authentication Handler](Configuring-Stormpath-Authentication-Handler)
 * [Accept an Email Address as the User Id on Login](Accept-an-Email-Address-as-the-User-Id-on-Login)
-
