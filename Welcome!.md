@@ -1,6 +1,4 @@
-### Welcome to the cas-addons wiki!
-
-The following topics are discussed briefly:
+### Topics
 
 * [Configuring JSON Service Registry](wiki/Configuring-JSON-Services-Registry)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
