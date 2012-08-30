@@ -12,4 +12,10 @@ Example:
 </bean>
 ```
 
+You also should use an instance of `EmailAddressPasswordCredentialsToPrincipalResolver`:
 
+```xml
+<bean class="net.unicon.cas.addons.authentication.principal.EmailAddressPasswordCredentialsToPrincipalResolver" >
+    <property name="attributeRepository" ref="attributeRepository" />
+</bean>
+```
