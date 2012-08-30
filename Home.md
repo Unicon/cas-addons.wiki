@@ -1,4 +1,4 @@
-### Topics
+### cas-addons documentation
 
 * [Configuring JSON Service Registry](wiki/Configuring-JSON-Services-Registry)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
