@@ -69,4 +69,5 @@
     <task:scheduled-tasks scheduler="springScheduler">        
         <task:scheduled ref="registeredServicesChangeDetectingEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="5000"/>
     </task:scheduled-tasks>
+</beans>
 ```
