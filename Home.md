@@ -1,7 +1,7 @@
 ### cas-addons documentation
 
 * [Configuring JSON Service Registry](wiki/Configuring-JSON-Services-Registry)
-* [Configuring MongoDb Service Registry](wiki/Configuring-MongoDb-Services-Registry)
+* [Configuring MongoDb Service Registry](wiki/Configuring-MongoDb-Service-Registry)
 * [Configuring JSON Person Directory Attributes](wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
 * [Configuring Stormpath Authentication Handler](wiki/Configuring-Stormpath-Authentication-Handler)
