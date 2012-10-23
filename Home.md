@@ -1,6 +1,6 @@
 ### cas-addons documentation
 
-* [Configuring JSON Service Registry](wiki/Configuring-JSON-Services-Registry)
+* [Configuring JSON Service Registry](wiki/Configuring-JSON-Service-Registry)
 * [Configuring MongoDb Service Registry](wiki/Configuring-MongoDb-Service-Registry)
 * [Configuring JSON Person Directory Attributes](wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
