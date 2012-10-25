@@ -62,7 +62,13 @@
         <context:exclude-filter type="annotation" expression="org.springframework.stereotype.Repository"/>
     </context:component-scan>
 
-    <!-- This aspect is optional and it just aims to suppress the duplicate reloading of services from both cas-core and cas-addons. WARNING: this relies on a fairly advanced feature of AspectJ compile-time weaving of aspects and including the woven DefaultServicesManagerImpl class in cas-addons.jar, therefore including 2 versions of this class (one from cas-core jar and one from cas-addons jar) and is therefore highly dependent on the classloading strategy of the target container. That means that cas-core version could be loaded by the target ClassLoader first and thus canceling the effect of the aspect altogether. Please also note that if this happens, there is no harm in the core behavior of CAS server and cas-addons - it is just that CAS default reloading cron job will periodically reload the services, in addition to cas-addons on-demand change-detecting reloading behavior -->
+    <!-- This aspect is optional and it just aims to suppress 
+         the duplicate reloading of services from both cas-core and cas-addons. 
+         WARNING: this relies on a fairly advanced feature of AspectJ compile-time weaving of aspects and    including the woven DefaultServicesManagerImpl class in cas-addons.jar, 
+therefore including 2 versions of this class 
+(one from cas-core jar and one from cas-addons jar) and is therefore highly dependent on the classloading strategy of the target container. 
+That means that cas-core version could be loaded by the target ClassLoader first and thus canceling the effect of the aspect altogether. 
+Please also note that if this happens, there is no harm in the core behavior of CAS server and cas-addons - it is just that CAS default reloading cron job will periodically reload the services, in addition to cas-addons on-demand change-detecting reloading behavior -->
     <bean id="reloadadableServicesManagerSupressionAspect" class="net.unicon.cas.addons.serviceregistry.ReloadableServicesManagerSuppressionAspect"
           factory-method="aspectOf"/>
 
