@@ -11,12 +11,12 @@ This implemetatation delegates to Apache Shiro's `HashService` API. If there are
 
 ### Configure with default values
 
-```xml
-<bean id="passwordEncoder" class="net.unicon.cas.addons.authentication.handler.ShiroHashServicePasswordEncoder"/>
-```
-
 ### Configure with all the exposed configuration values
 
 ```xml
-<bean id="passwordEncoder" class="net.unicon.cas.addons.authentication.handler.ShiroHashServicePasswordEncoder"/>
-```    
+<bean id="passwordEncoder" class="net.unicon.cas.addons.authentication.handler.ShiroHashServicePasswordEncoder"
+      p:digestAlgorithmName="SHA-1"
+      p:salt="mySuperSaltString"
+      p:hashIterations="100"/>
+```
+    
