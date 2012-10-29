@@ -7,7 +7,7 @@ Since version `1.0.2` of cas-addons, there is an implementation of CAS' `Passwor
 * `SHA-384`
 * `SHA-512`
 
-This implemetatation delegates to Apache Shiro's `HashService` API. If there are no options are provided at this encoder's bean configuration time, the default values from [DefaultHashService](http://shiro.apache.org/static/current/apidocs/org/apache/shiro/crypto/hash/DefaultHashService.html) are used.
+This implemetatation delegates to Apache Shiro's `HashService` API. If there are no options provided at this encoder's bean configuration time, the default values from [DefaultHashService](http://shiro.apache.org/static/current/apidocs/org/apache/shiro/crypto/hash/DefaultHashService.html) are used.
 
 ### Configure with default values
 
