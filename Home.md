@@ -6,3 +6,4 @@
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
 * [Configuring Stormpath Authentication Handler](wiki/Configuring-Stormpath-Authentication-Handler)
 * [Accept an Email Address as the User Id on Login](wiki/Accept-an-Email-Address-as-the-User-Id-on-Login)
+* [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
