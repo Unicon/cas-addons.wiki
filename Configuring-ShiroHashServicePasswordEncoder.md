@@ -11,6 +11,10 @@ This implemetatation delegates to Apache Shiro's `HashService` API. If there are
 
 ### Configure with default values
 
+```xml
+<bean id="passwordEncoder" class="net.unicon.cas.addons.authentication.handler.ShiroHashServicePasswordEncoder"/>      
+```
+
 ### Configure with all the exposed configuration values
 
 ```xml
