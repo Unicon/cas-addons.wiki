@@ -16,3 +16,11 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
    }
 }
 ```
+
+2. Redefine the standard `serviceAuthorizationCheck` bean in `WEB-INF/cas-servlet.xml`
+
+```xml
+<bean id="serviceAuthorizationCheck" class="net.unicon.cas.addons.web.flow.ServiceAuthorizationCheckWithCustomView">
+       <constructor-arg index="0" ref="servicesManager"/>
+</bean>
+```
