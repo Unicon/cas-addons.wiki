@@ -24,3 +24,19 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
        <constructor-arg index="0" ref="servicesManager"/>
 </bean>
 ```
+
+3. Redefine the standard `serviceAuthorizationCheck` action state in `WEB-INF/login-webflow.xml`
+
+```xml
+<action-state id="serviceAuthorizationCheck">
+    <evaluate expression="serviceAuthorizationCheck"/>
+    <transition on="success" to="generateLoginTicket"/>
+    <transition on="no" to="redirectToUnauthorizedUrl"/>
+</action-state>
+```
+
+4. Add the definition of `redirectToUnauthorizedUrl` end state in `WEB-INF/login-webflow.xml`
+
+```xml
+<end-state id="redirectToUnauthorizedUrl" view="externalRedirect:${requestScope.unauthorizedUrl}" />
+```
