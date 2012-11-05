@@ -2,7 +2,7 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
 
 ## Configuration
 
-1. Configure service(s) in `servicesRegistry.conf`
+* Configure service(s) in `servicesRegistry.conf`
 
 ```json
 {
@@ -17,7 +17,7 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
 }
 ```
 
-2. Redefine the standard `serviceAuthorizationCheck` bean in `WEB-INF/cas-servlet.xml`
+* Redefine the standard `serviceAuthorizationCheck` bean in `WEB-INF/cas-servlet.xml`
 
 ```xml
 <bean id="serviceAuthorizationCheck" class="net.unicon.cas.addons.web.flow.ServiceAuthorizationCheckWithCustomView">
@@ -25,7 +25,7 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
 </bean>
 ```
 
-3. Redefine the standard `serviceAuthorizationCheck` action state in `WEB-INF/login-webflow.xml`
+* Redefine the standard `serviceAuthorizationCheck` action state in `WEB-INF/login-webflow.xml`
 
 ```xml
 <action-state id="serviceAuthorizationCheck">
@@ -35,7 +35,7 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
 </action-state>
 ```
 
-4. Add the definition of `redirectToUnauthorizedUrl` end state in `WEB-INF/login-webflow.xml`
+* Add the definition of `redirectToUnauthorizedUrl` end state in `WEB-INF/login-webflow.xml`
 
 ```xml
 <end-state id="redirectToUnauthorizedUrl" view="externalRedirect:${requestScope.unauthorizedUrl}" />
