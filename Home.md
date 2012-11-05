@@ -7,3 +7,4 @@
 * [Configuring Stormpath Authentication Handler](wiki/Configuring-Stormpath-Authentication-Handler)
 * [Accept an Email Address as the User Id on Login](wiki/Accept-an-Email-Address-as-the-User-Id-on-Login)
 * [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
+* [Configuring custom unauthorized service redirect URL](wiki/Configuring-URL)
