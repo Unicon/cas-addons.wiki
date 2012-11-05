@@ -1,1 +1,18 @@
-s
+Since version `1.0.2` of cas-addons there is an ability to configure a custom redirect URL that will be followed after a login web flow ends in the case where a registered service is configured with `unauthorizedUrl` extra attribute and has been disabled i.e. `enabled=false`
+
+## Configuration
+
+1. Configure service(s) in `servicesRegistry.conf`
+
+```json
+{
+   "id":"1",
+   "serviceId":"https://www.google.com",
+   "name":"GOOGLE",
+   "description":"Test Google service",
+   "enabled":false,
+   "extraAttributes":{                
+       "unauthorizedUrl":"https://example.com/mySuperUnauthorizedWarningPage"
+   }
+}
+```
