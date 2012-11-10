@@ -20,3 +20,11 @@ Since version `1.0.3` of cas-addons, there is an `Active SSO Sessions Report` av
   } ]
 }
 ```
+
+In case of any difficulties producing this report (for example EhCacheTicketRegistry does not currently support a bulk retrieval of all tickets, etc.), a `notAvailable` representation with a relevant message will be returned. For example:
+
+```json
+{
+  "notAvailable" : "The underlying implementation of <TicketRegistry> does not support a bulk retrieval of tickets"
+}
+```
