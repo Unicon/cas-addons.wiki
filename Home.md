@@ -8,3 +8,4 @@
 * [Accept an Email Address as the User Id on Login](wiki/Accept-an-Email-Address-as-the-User-Id-on-Login)
 * [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
 * [Configuring custom unauthorized service redirect URL](wiki/Configuring-custom-redirect-URLs-for-unauthorized-services)
+* [Active SSO Sessions Report](wiki/Active-SSO-Sessions-Report)
