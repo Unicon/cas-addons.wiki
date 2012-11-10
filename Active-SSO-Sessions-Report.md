@@ -28,3 +28,53 @@ In case of any difficulties producing this report (for example EhCacheTicketRegi
   "notAvailable" : "The underlying implementation of <TicketRegistry> does not support a bulk retrieval of tickets"
 }
 ```
+
+## Configuration
+
+* Bring `web.xml` from CAS core into an overlay and add the following:
+
+```xml
+<servlet>
+   <servlet-name>Jersey REST resource to expose active sso sessions</servlet-name>
+   <servlet-class>com.sun.jersey.spi.spring.container.servlet.SpringServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+   <servlet-name>Jersey REST resource to expose active sso sessions</servlet-name>
+   <url-pattern>/sso-sessions</url-pattern>
+</servlet-mapping>
+```
+
+* Add `activeSsoSessionsReportContext.xml` to `WEB-INF/spring-configuration` with the following contents:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.1.xsd">
+
+    <context:component-scan base-package="net.unicon.cas.addons.info"/>
+    <context:component-scan base-package="net.unicon.cas.addons.ticket"/>
+    <context:annotation-config/>
+
+</beans>
+```
+
+In order to secure this endpoint, the easiest way is to use IP subnet restriction (similar to the default CAS' `/status` endpoint):
+
+* Add the following to `web.xml`:
+
+```xml
+<filter-mapping>
+   <filter-name>springSecurityFilterChain</filter-name>
+   <url-pattern>/sso-sessions/*</url-pattern>
+</filter-mapping>
+```
+
+* Bring `WEB-INF/spring-configuration/securityContext.xml` from CAS core into an overlay and add the following:
+
+```xml
+<sec:http pattern="/sso-sessions/**" entry-point-ref="notAuthorizedEntryPoint" use-expressions="true" auto-config="true">
+    <sec:intercept-url pattern="/sso-sessions" access="hasIpAddress('${cas.securityContext.status.allowedSubnet}')"/>
+  </sec:http>
+```
