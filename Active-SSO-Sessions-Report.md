@@ -75,6 +75,6 @@ In order to secure this endpoint, the easiest way is to use IP subnet restrictio
 
 ```xml
 <sec:http pattern="/sso-sessions/**" entry-point-ref="notAuthorizedEntryPoint" use-expressions="true" auto-config="true">
-    <sec:intercept-url pattern="/sso-sessions" access="hasIpAddress('${cas.securityContext.status.allowedSubnet}')"/>
-  </sec:http>
+   <sec:intercept-url pattern="/sso-sessions" access="hasIpAddress('${cas.securityContext.status.allowedSubnet}')"/>
+</sec:http>
 ```
