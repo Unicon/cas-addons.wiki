@@ -21,6 +21,10 @@ Since version `1.0.3` of cas-addons, there is an `Active SSO Sessions Report` av
 }
 ```
 
+*NOTE: * version `1.0.4` removes `tgt_id` from the report. So if you do not want to expose tgt ids, use version `1.0.4`
+***
+
+
 In case of any difficulties producing this report (for example EhCacheTicketRegistry does not currently support a bulk retrieval of all tickets, etc.), a `notAvailable` representation with a relevant message will be returned. For example:
 
 ```json
