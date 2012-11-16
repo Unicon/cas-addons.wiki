@@ -1,4 +1,4 @@
-Since version `1.0.5` of cas-addons there is an ability to configure a custom redirect URL that will be followed after a login web flow ends in the case where a registered service is configured with `unauthorizedUrl` extra attribute and has been disabled i.e. `enabled=false`
+Since version `1.0.5` of cas-addons there is an ability to configure a custom redirect URL that will be followed after a login web flow ends in the case where a registered service is configured with `disabledServiceUrl` extra attribute and has been disabled i.e. `enabled=false`
 
 ## Configuration
 
