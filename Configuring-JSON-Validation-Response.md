@@ -13,7 +13,7 @@ This is the lightweight JSON validation response for service tickets. The succes
 
 Of course there is a SAML validation response already baked into CAS, but over the years we've noticed a pattern where folks wanted a lightweight response with attributes and resorted to 'hack' success view JSP to do that. With this view, there is no need to do that (should one choose to use it). 
 
-After having declared the cas-addon dependency in your `pom.xml` file, adjust your local CAS overlay with the following changes:
+After having declared the cas-addon dependency in your `pom.xml` file, adjust your local CAS overlay with the following changes in cas-servlet.xml:
 
 ```xml
 <bean id="jsonSucessView" class="net.unicon.cas.addons.response.ServiceValidateSuccessJsonView"/>
