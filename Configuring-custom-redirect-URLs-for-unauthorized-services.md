@@ -1,4 +1,4 @@
-Since version `1.0.2` of cas-addons there is an ability to configure a custom redirect URL that will be followed after a login web flow ends in the case where a registered service is configured with `unauthorizedUrl` extra attribute and has been disabled i.e. `enabled=false`
+Since version `1.0.5` of cas-addons there is an ability to configure a custom redirect URL that will be followed after a login web flow ends in the case where a registered service is configured with `unauthorizedUrl` extra attribute and has been disabled i.e. `enabled=false`
 
 ## Configuration
 
@@ -12,7 +12,7 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
    "description":"Test Google service",
    "enabled":false,
    "extraAttributes":{                
-       "unauthorizedUrl":"https://example.com/mySuperUnauthorizedWarningPage"
+       "disabledServiceUrl":"https://example.com/mySuperUnauthorizedWarningPage"
    }
 }
 ```
@@ -31,12 +31,12 @@ Since version `1.0.2` of cas-addons there is an ability to configure a custom re
 <action-state id="serviceAuthorizationCheck">
     <evaluate expression="serviceAuthorizationCheck"/>
     <transition on="success" to="generateLoginTicket"/>
-    <transition on="no" to="redirectToUnauthorizedUrl"/>
+    <transition on="no" to="redirectToDisabledServiceUrl"/>
 </action-state>
 ```
 
-* Add the definition of `redirectToUnauthorizedUrl` end state in `WEB-INF/login-webflow.xml`
+* Add the definition of `redirectToDisabledServiceUrl` end state in `WEB-INF/login-webflow.xml`
 
 ```xml
-<end-state id="redirectToUnauthorizedUrl" view="externalRedirect:${requestScope.unauthorizedUrl}" />
+<end-state id="redirectToDisabledServiceUrl" view="externalRedirect:${requestScope.disabledServiceUrl}" />
 ```
