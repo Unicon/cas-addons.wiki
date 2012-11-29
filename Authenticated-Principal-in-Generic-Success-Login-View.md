@@ -2,7 +2,7 @@ If you have use case such that you have described and you must have an access to
 
 Follow these steps in your CAS maven overlay:
 
-1. Bring cas-addons dependency into the pom:
+- Bring cas-addons dependency into the pom:
 ```
 <dependency>
 	<groupId>net.unicon.cas</groupId>
@@ -11,7 +11,7 @@ Follow these steps in your CAS maven overlay:
 </dependency>
 ```
 
-2. Define the `authenticationSupport` bean in the application context (this could go into any Spring xml file under `WEB-INF/spring-configuration`):
+- Define the `authenticationSupport` bean in the application context (this could go into any Spring xml file under `WEB-INF/spring-configuration`):
 
 ```
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -26,7 +26,7 @@ http://www.springframework.org/schema/beans/spring-beans.xsd"/>
 </beans>
 ```
 
-3. In `WEB-INF/login-webflow.xml` re-define `viewGenericLoginSuccess` end state like so:
+- In `WEB-INF/login-webflow.xml` re-define `viewGenericLoginSuccess` end state like so:
 
 ```
 <end-state id="viewGenericLoginSuccess" view="casLoginGenericSuccessView">
