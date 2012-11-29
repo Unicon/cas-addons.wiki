@@ -80,7 +80,7 @@
 
     <bean id="registeredServicesChangeDetectingEventNotifier"
           class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
-          c:watchedResource="file:/opt/cas/unicon/servicesRegistry.conf"/>
+          c:watchedResource="file:/etc/cas/servicesRegistry.conf"/>
 
     <task:scheduler id="springScheduler" pool-size="3"/>
 
