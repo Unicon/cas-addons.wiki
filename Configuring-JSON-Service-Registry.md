@@ -41,7 +41,7 @@
 ```xml
 <bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" 
           init-method="loadServices">
-          <constructor-arg index="0" value="file:/opt/cas/servicesRegistry.conf"/>
+          <constructor-arg index="0" value="file:/etc/cas/servicesRegistry.conf"/>
 </bean>
 ```
 
