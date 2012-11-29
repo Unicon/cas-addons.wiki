@@ -1,4 +1,4 @@
-* Create JSON configuration file `servicesRegistry.conf` and put it in `/opt/cas`. Example services definitions:
+* Create JSON configuration file `servicesRegistry.conf` and put it in `/etc/cas`. Example services definitions:
 ```json
 {
     "services":[
