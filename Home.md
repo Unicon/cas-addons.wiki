@@ -9,3 +9,5 @@
 * [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
 * [Configuring custom unauthorized service redirect URL](wiki/Configuring-custom-redirect-URLs-for-unauthorized-services)
 * [Active SSO Sessions Report](wiki/Active-SSO-Sessions-Report)
+* [Authenticated Principal in Generic Success Login View](wiki/Authenticated-Principal-in-Generic-Success-Login-View)
+
