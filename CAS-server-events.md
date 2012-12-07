@@ -18,8 +18,8 @@ These actions are turned into the following Spring `ApplicationEvent`s:
 
 ## Configuration
 
-1) First configure the events publisher aspect using Spring's `<aop:aspectj-autoproxy/>`
-2) To configure listeners for these events in the CAS application context (configured in CAS maven overlay), one could simply create these listeners and annotate them with `@Component` to let Spring pick them up during bootstrap. Here is a sample config (taken from a sample app available in Unicon's sample CAS maven overlay):
+1. First configure the events publisher aspect using Spring's `<aop:aspectj-autoproxy/>`
+2. To configure listeners for these events in the CAS application context (configured in CAS maven overlay), one could simply create these listeners and annotate them with `@Component` to let Spring pick them up during bootstrap. Here is a sample config (taken from a sample app available in Unicon's sample CAS maven overlay):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
