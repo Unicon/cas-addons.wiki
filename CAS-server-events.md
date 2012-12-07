@@ -54,3 +54,11 @@ These actions are turned into the following Spring `ApplicationEvent`s:
 
 </beans>
 ```
+
+## Sample CAS overlay
+
+Here is a [sample CAS overlay](https://github.com/Unicon/unicon-cas-overlay/tree/camel) demonstrating capturing of all the CAS events and then publishing them to preconfigured [Apache Camel's](http://camel.apache.org/) `websocket` endpoint to be instantly picked up by a WebSocket client running in a browser. Here are the relevant parts of interest:
+
+* [Events publisher config](https://github.com/Unicon/unicon-cas-overlay/blob/camel/src/main/webapp/WEB-INF/spring-configuration/casEventsPublisherContext.xml)
+* [Events listeners and CamelContext config](https://github.com/Unicon/unicon-cas-overlay/blob/camel/src/main/webapp/WEB-INF/spring-configuration/camel-context.xml)
+* [Events listeners implementations](https://github.com/Unicon/unicon-cas-overlay/blob/camel/src/main/java/net/unicon/cas/overlay/events/CasEventsCamelGateway.java)
