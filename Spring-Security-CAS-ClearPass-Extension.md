@@ -12,7 +12,8 @@ Once you have:
 ##Configuration
 
 ```xml
-<!-- Note the 'erase-credentials' property set to false. This tells Spring Security to preserve the password retrieved from CAS' clearPass endpoint -->
+<!-- Note the 'erase-credentials' property set to false. This tells Spring Security
+     to preserve the password retrieved from CAS' clearPass endpoint -->
 <authentication-manager alias="authManager" erase-credentials="false">
 	<authentication-provider ref="casAuthProvider" />
 </authentication-manager>
