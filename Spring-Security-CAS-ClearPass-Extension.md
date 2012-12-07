@@ -1,4 +1,4 @@
-This is a [Spring Security CAS ClearPass Extension](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/client/springsecurity/ClearpassRetrievingCasAuthenticationProvider.java) to easily retrieve the principal's password.
+Since version `1.1` of cas-addons there is a [Spring Security CAS ClearPass Extension](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/client/springsecurity/ClearpassRetrievingCasAuthenticationProvider.java) to easily retrieve the principal's password.
 
 ##Overview
 Once you have:
