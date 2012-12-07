@@ -7,4 +7,8 @@ Currently the following CAS actions are intercepted:
 * Establishing of an SSO session - by means of `CentralAuthenticationService#createTicketGrantingTicket` API execution
 * Destruction of an SSO session - by means of `CentralAuthenticationService#destroyTicketGrantingTicket` API execution
 * Generation of a Service Ticket - by means of `CentralAuthenticationService#grantServiceTicket` API execution
-* Validation of a Service Ticket - by means of `CentralAuthenticationService#validateServiceTicket` API execution 
+* Validation of a Service Ticket - by means of `CentralAuthenticationService#validateServiceTicket` API execution
+
+These actions are turned into the following Spring `ApplicationEvent`s:
+
+* [1](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/info/events/CasSsoSessionEstablishedEvent.java) 
