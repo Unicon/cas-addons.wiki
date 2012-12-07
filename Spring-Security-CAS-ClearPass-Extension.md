@@ -23,4 +23,4 @@ class="net.unicon.cas.addons.client.springsecurity.ClearpassRetrievingCasAuthent
    p:clearPassEndpointUrl="${clearpass.endpoint.url}"
 ```	
 
-- [The sample app demonstrating this](https://github.com/Unicon/iam-labs/tree/master/cas-spring-security-clearpass)
+[Here is a sample app demonstrating this feature.](https://github.com/Unicon/iam-labs/tree/master/cas-spring-security-clearpass)
