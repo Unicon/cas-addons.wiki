@@ -11,4 +11,32 @@ Currently the following CAS actions are intercepted:
 
 These actions are turned into the following Spring `ApplicationEvent`s:
 
-* [1](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/info/events/CasSsoSessionEstablishedEvent.java) 
+* [CasSsoSessionEstablishedEvent](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/info/events/CasSsoSessionEstablishedEvent.java)
+* [CasSsoSessionDestroyedEvent](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/info/events/CasSsoSessionDestroyedEvent.java)
+* [CasServiceTicketGrantedEvent](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/info/events/CasServiceTicketGrantedEvent.java)
+* [CasServiceTicketValidatedEvent](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/info/events/CasServiceTicketValidatedEvent.java)
+
+## Configuration
+
+1) First configure the events publisher aspect using Spring's `<aop:aspectj-autoproxy/>`
+2) To configure listeners for these events in the CAS application context (configured in CAS maven overlay), one could simply create these listeners and annotate them with `@Component` to let Spring pick them up during bootstrap. Here is a sample config (taken from a sample app available in Unicon's sample CAS maven overlay):
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:c="http://www.springframework.org/schema/c"
+       xmlns:aop="http://www.springframework.org/schema/aop"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/aop http://www.springframework.org/schema/aop/spring-aop.xsd">
+
+       <aop:aspectj-autoproxy/>
+
+       <bean id="authenticationSupport" class="net.unicon.cas.addons.authentication.internal.DefaultAuthenticationSupport"
+             c:ticketRegistry-ref="ticketRegistry"/>
+
+       <bean id="casEventsPublisher" class="net.unicon.cas.addons.info.events.CentralAuthenticationServiceEventsPublishingAspect"
+             c:authenticationSupport-ref="authenticationSupport"/>
+
+</beans>
+```
