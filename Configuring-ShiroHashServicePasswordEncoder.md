@@ -22,7 +22,7 @@ This implemetatation delegates to Apache Shiro's `HashService` API. If there are
 <bean id="passwordEncoder" class="net.unicon.cas.addons.authentication.handler.ShiroHashServicePasswordEncoder" 
       init-method="init"
       p:digestAlgorithmName="SHA-1"
-      p:salt="mySuperSaltString"
+      p:salt="Fe7(CN)18"
       p:hashIterations="100"/>
 ```
     
