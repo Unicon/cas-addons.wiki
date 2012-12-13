@@ -26,6 +26,25 @@ Since version `1.0.3` of cas-addons, there is an `Active SSO Sessions Report` av
 **WARNING:** Expose TGT IDs only with care.  Anyone in possession of a TGT ID can participate in the corresponding end user's CAS single sign-on session.
 ***
 
+Example of `1.0.4` and later report:
+
+```json
+{
+  "activeSsoSessions" : [ {
+    "number_of_uses" : 1,
+    "authenticated_principal" : "test",
+    "authentication_date" : "2012-11-08T18:47:13.925+0000"
+  }, {
+    "number_of_uses" : 4,
+    "authenticated_principal" : "test2",
+    "authentication_date" : "2012-11-08T18:47:30.623+0000"
+  }, {
+    "number_of_uses" : 1,
+    "authenticated_principal" : "test5",
+    "authentication_date" : "2012-11-08T18:48:04.317+0000"
+  } ]
+}
+```
 
 In case of any difficulties producing this report (for example EhCacheTicketRegistry does not currently support a bulk retrieval of all tickets, etc.), a `notAvailable` representation with a relevant message will be returned. For example:
 
