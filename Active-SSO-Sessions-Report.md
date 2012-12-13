@@ -22,6 +22,8 @@ Since version `1.0.3` of cas-addons, there is an `Active SSO Sessions Report` av
 ```
 
 **NOTE:** version `1.0.4` removes `tgt_id` from the report. So if you do not want to expose tgt ids, use version `1.0.4`
+
+**WARNING:** Expose TGT IDs only with care.  Anyone in possession of a TGT ID can participate in the corresponding end user's CAS single sign-on session.
 ***
 
 
