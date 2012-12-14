@@ -12,3 +12,4 @@
 * [Authenticated Principal in Generic Success Login View](wiki/Authenticated-Principal-in-Generic-Success-Login-View)
 * [Spring Security CAS ClearPass Extension](wiki/Spring-Security-CAS-ClearPass-Extension)
 * [Capturing CAS server's events](wiki/CAS-server-events)
+* [Restricting ClearPass to Proxy Authentication](wiki/Restricting-ClearPass-to-Proxy-Authentication)
