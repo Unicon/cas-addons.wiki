@@ -15,7 +15,7 @@ Adjust the `casValidationFilter` in your `clearpass-configuration.xml` as such:
     <property name="exceptionOnValidationFailure" value="false"/>
     <property name="useSession" value="true"/>
     <property name="ticketValidator">
-      <bean class="org.jasig.cas.client.validation.ClearPassProxyTicketValidator">
+      <bean class="net.unicon.cas.addons.client.validation.ClearPassProxyTicketValidator">
         <constructor-arg index="0" value="${server.prefix}" />
         <property name="acceptAnyProxy" value="true" /> <!-- Should ultimately be set to false  -->
       </bean>
