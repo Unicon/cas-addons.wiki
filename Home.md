@@ -11,4 +11,4 @@
 * [Active SSO Sessions Report](wiki/Active-SSO-Sessions-Report)
 * [Authenticated Principal in Generic Success Login View](wiki/Authenticated-Principal-in-Generic-Success-Login-View)
 * [Capturing CAS server's events](wiki/CAS-server-events)
-* [Configuring services initiating SSO sessions](/)
+* [Configuring services initiating SSO sessions](wiki/Configuring-services-initiating-SSO-sessions)
