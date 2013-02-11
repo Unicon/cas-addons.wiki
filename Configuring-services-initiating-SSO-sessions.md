@@ -2,7 +2,7 @@ Since version `1.2` there is a facility in `cas-addons` that allows a fine grain
 
 ## Configuration
 
-* Configure [JSON services registry](/)
+* Configure [JSON services registry](wiki/Configuring-JSON-Service-Registry)
 
 * Set `initiateSSO` extra attribute to `true` for services that will initiate WebSSO. All other services `WILL NOT` initiate WebSSO:
 
