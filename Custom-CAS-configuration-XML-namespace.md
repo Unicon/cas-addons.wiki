@@ -29,14 +29,28 @@ Just declare the `http://unicon.net/schema/cas` namespace in the XML header of S
 Note that the default location of a configuration file containing JSON blocks for registered services is `/etc/cas/registeredServices.conf`. If more explicit configuration of this file's location is desired, use this form:
 
 ```xml
-<cas:json-services-registry config-file="classpath:/some/other/path/servicesRegistry.conf"/>
+<cas:json-services-registry config-file="file:/some/other/path/servicesRegistry.conf"/>
 ```
 
 This is equivalent of the following standard Spring bean declaration:
 
 ```xml
 <bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" init-method="loadServices" lazy-init="true">
-        <constructor-arg index="0" value="${services.registry.config.location}"/>
+        <constructor-arg index="0" value="file:/some/other/path/servicesRegistry.conf"/>
+```
+
+### Resource Change Detector
+
+```xml
+<cas:resource-change-detector id="registeredServicesChangeDetector" watched-resource="file:/etc/cas/servicesRegistry.conf"/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+
+```xml
+<bean id="registeredServicesChangeDetector"
+          class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
+          c:watchedResource="file:/etc/cas/servicesRegistry.conf"/>
 ```
 
 
