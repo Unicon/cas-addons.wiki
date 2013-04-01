@@ -2,7 +2,7 @@ Since version `1.3` of cas-addons there is a custom Spring beans XML configurati
 
 ## Namespace declaration
 
-Just declare the `http://unicon.net/schema/cas` namespace in the XML header of Spring's application context file where elements of this namespace will be used:
+Just declare the `http://unicon.net/schema/cas` namespace in the `beans` header of Spring's application context file where elements of this namespace will be used:
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
