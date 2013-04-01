@@ -7,7 +7,7 @@ Just declare the `http://unicon.net/schema/cas` namespace in the XML header of S
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-       xmlns:cas="http://unicon.net/schema/cas" xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:cas="http://unicon.net/schema/cas"
        xsi:schemaLocation="http://www.springframework.org/schema/beans
                            http://www.springframework.org/schema/beans/spring-beans.xsd
                            http://unicon.net/schema/cas
