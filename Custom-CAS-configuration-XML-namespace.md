@@ -119,7 +119,7 @@ This is equivalent of the following standard Spring bean declaration:
 
         <property name="credentialsToPrincipalResolvers">
             <list>
-                <bean                      class="org.jasig.cas.authentication.principal.UsernamePasswordCredentialsToPrincipalResolver"
+                <bean class="org.jasig.cas.authentication.principal.UsernamePasswordCredentialsToPrincipalResolver"
                         p:attributeRepository-ref="attributeRepository"/>
 
                 <bean class="org.jasig.cas.authentication.principal.HttpBasedServiceCredentialsToPrincipalResolver"/>
