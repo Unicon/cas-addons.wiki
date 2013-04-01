@@ -1,6 +1,6 @@
 Since version `1.3` of cas-addons there is a custom Spring beans XML configuration namespace for key cas-addons beans as well as some core CAS beans. Having such a namespace should greatly reduce a copy/paste generic bean boilerplate and add more intention revealing shape to the application context config when working with custom war overlays of CAS server software. Another advantage for this custom namespace schema is a wonderful support of moder IDEs for XML schemas and code/XML auto-completion. 
 
-### Namespace declaration
+## Namespace declaration
 
 Just declare the `http://unicon.net/schema/cas` namespace in the XML header of Spring's application context file where elements of this namespace will be used:
 
@@ -18,9 +18,9 @@ Just declare the `http://unicon.net/schema/cas` namespace in the XML header of S
 </beans>
 ```
 
-### Available elements
+## Available elements
 
-#### JSON Services Registry
+### JSON Services Registry
 
 ```xml
 <cas:json-services-registry/>
@@ -38,3 +38,5 @@ This is equivalent of the following standard Spring bean declaration:
 <bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" init-method="loadServices" lazy-init="true">
         <constructor-arg index="0" value="${services.registry.config.location}"/>
 ```
+
+
