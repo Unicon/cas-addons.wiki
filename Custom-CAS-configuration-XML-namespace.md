@@ -17,3 +17,18 @@ Just declare the `http://unicon.net/schema/cas` namespace in the XML header of S
 
 </beans>
 ```
+
+### Available elements
+
+#### JSON Services Registry
+
+```xml
+<cas:json-services-registry/>
+```
+
+Note that the default location of a configuration file containing JSON blocks for registered services is `/etc/cas/registeredServices.conf`. If more explicit configuration of this file's location is desired, use this form:
+
+```xml
+<cas:json-services-registry config-file="classpath:/some/other/path/servicesRegistry.conf"/>
+```
+
