@@ -134,3 +134,13 @@ This is equivalent of the following standard Spring bean declaration:
         </property>
     </bean>
 ```
+
+## Example config
+
+The example config files utilizing this namespace could be found in Unicon's reference implementation of CAS war overlay:
+
+* [Deployer config](https://github.com/Unicon/unicon-cas-overlay/blob/master/src/main/webapp/WEB-INF/deployerConfigContext.xml)
+
+* [Resource change watcher config](https://github.com/Unicon/unicon-cas-overlay/blob/master/src/main/webapp/WEB-INF/spring-configuration/resourceChangeWatcherContext.xml)
+
+* [Events publisher config](https://github.com/Unicon/unicon-cas-overlay/blob/master/src/main/webapp/WEB-INF/spring-configuration/casEventsPublisherContext.xml)
