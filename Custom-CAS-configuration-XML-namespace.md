@@ -35,8 +35,10 @@ Note that the default location of a configuration file containing JSON blocks fo
 This is equivalent of the following standard Spring bean declaration:
 
 ```xml
-<bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" init-method="loadServices" lazy-init="true">
+<bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" 
+                              init-method="loadServices">
         <constructor-arg index="0" value="file:/some/other/path/servicesRegistry.conf"/>
+</bean>
 ```
 
 ### Resource Change Detector
