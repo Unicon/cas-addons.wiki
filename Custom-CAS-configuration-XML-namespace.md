@@ -1,3 +1,19 @@
 Since version `1.3` of cas-addons there is a custom Spring beans XML configuration namespace for key cas-addons beans as well as some core CAS beans. Having such a namespace should greatly reduce a copy/paste generic bean boilerplate and add more intention revealing shape to the application context config when working with custom war overlays of CAS server software. Another advantage for this custom namespace schema is a wonderful support of moder IDEs for XML schemas and code/XML auto-completion. 
 
 ### Namespace declaration
+
+Just declare the following namespace in the XML header of Spring's application context file where elements of this namespace will be used:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas" xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons-1.3.xsd">
+
+...
+
+</beans>
+```
