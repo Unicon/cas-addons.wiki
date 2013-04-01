@@ -32,3 +32,9 @@ Note that the default location of a configuration file containing JSON blocks fo
 <cas:json-services-registry config-file="classpath:/some/other/path/servicesRegistry.conf"/>
 ```
 
+This is equivalent of the following standard Spring bean declaration:
+
+```xml
+<bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" init-method="loadServices" lazy-init="true">
+        <constructor-arg index="0" value="${services.registry.config.location}"/>
+```
