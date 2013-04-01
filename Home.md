@@ -12,4 +12,4 @@
 * [Authenticated Principal in Generic Success Login View](wiki/Authenticated-Principal-in-Generic-Success-Login-View)
 * [Capturing CAS server's events](wiki/CAS-server-events)
 * [Configuring services initiating SSO sessions](wiki/Configuring-services-initiating-SSO-sessions)
-* [Custom CAS configuration XML namespace](wiki/dd)
+* [Custom CAS configuration XML namespace](wiki/Custom-CAS-configuration-XML-namespace)
