@@ -1,4 +1,4 @@
-Since version `1.3` of cas-addons there is a custom Spring beans XML configuration namespace for key cas-addons beans as well as some core CAS beans. Having such a namespace should greatly reduce a copy/paste generic bean boilerplate and add more intention revealing shape to the application context config when working with custom war overlays of CAS server software. Another advantage for this custom namespace schema is a wonderful support of moder IDEs for XML schemas and code/XML auto-completion. 
+Since version `1.3` of cas-addons there is a custom Spring beans XML configuration namespace for key cas-addons beans as well as some core CAS beans. Having such a namespace should greatly reduce a copy/paste generic bean boilerplate and add more intention revealing shape to the application context config when working with custom war overlays of CAS server software. Another advantage for this custom namespace schema is a wonderful support of modern IDEs for XML schemas and code/XML auto-completion. 
 
 ## Namespace declaration
 
@@ -55,4 +55,14 @@ This is equivalent of the following standard Spring bean declaration:
           c:watchedResource="file:/etc/cas/servicesRegistry.conf"/>
 ```
 
+### Default Authentication Support
 
+```xml
+<cas:default-authentication-support/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="authenticationSupport" class="net.unicon.cas.addons.authentication.internal.DefaultAuthenticationSupport"
+             c:ticketRegistry-ref="ticketRegistry"/>
+```
