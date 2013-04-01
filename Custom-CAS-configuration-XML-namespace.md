@@ -33,7 +33,6 @@ Note that the default location of a configuration file containing JSON blocks fo
 ```
 
 This is equivalent of the following standard Spring bean declaration:
-
 ```xml
 <bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" 
                               init-method="loadServices">
@@ -48,7 +47,6 @@ This is equivalent of the following standard Spring bean declaration:
 ```
 
 This is equivalent of the following standard Spring bean declaration:
-
 ```xml
 <bean id="registeredServicesChangeDetector"
           class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
@@ -65,4 +63,74 @@ This is equivalent of the following standard Spring bean declaration:
 ```xml
 <bean id="authenticationSupport" class="net.unicon.cas.addons.authentication.internal.DefaultAuthenticationSupport"
              c:ticketRegistry-ref="ticketRegistry"/>
+```
+
+### Default CAS Events Publisher 
+
+```xml
+<cas:default-events-publisher/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="casEventsPublisher" class="net.unicon.cas.addons.info.events.CentralAuthenticationServiceEventsPublishingAspect"
+             c:authenticationSupport-ref="authenticationSupport"/>
+```
+
+### Default Registered Services Policies
+
+```xml
+<cas:default-registered-services-policies/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="registeredServicesPolicies" class="net.unicon.cas.addons.serviceregistry.services.internal.DefaultRegisteredServicesPolicies"/>
+```
+
+### Default Health Check Monitor
+
+```xml
+<cas:default-health-check-monitor/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="healthCheckMonitor" class="org.jasig.cas.monitor.HealthCheckMonitor">
+        <property name="monitors">
+            <list>
+                <bean class="org.jasig.cas.monitor.MemoryMonitor"
+                      p:freeMemoryWarnThreshold="10"/>
+            </list>
+        </property>
+    </bean>
+```
+
+### Default Testing Authentication Manager
+
+```xml
+<cas:default-test-authentication-manager/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="authenticationManager"
+          class="org.jasig.cas.authentication.AuthenticationManagerImpl">
+
+        <property name="credentialsToPrincipalResolvers">
+            <list>
+                <bean                      class="org.jasig.cas.authentication.principal.UsernamePasswordCredentialsToPrincipalResolver"
+                        p:attributeRepository-ref="attributeRepository"/>
+
+                <bean class="org.jasig.cas.authentication.principal.HttpBasedServiceCredentialsToPrincipalResolver"/>
+            </list>
+        </property>
+        <property name="authenticationHandlers">
+            <list>
+                <bean class="org.jasig.cas.authentication.handler.support.HttpBasedServiceCredentialsAuthenticationHandler"
+                      p:httpClient-ref="httpClient" />
+                <bean class="org.jasig.cas.authentication.handler.support.SimpleTestUsernamePasswordAuthenticationHandler"/>                
+            </list>
+        </property>
+    </bean>
 ```
