@@ -30,16 +30,41 @@ cas-addons fixes both of these 'inconveniences' by providing a convenient extens
 * Define Spring beans:
 ```xml
 <bean id="attributeRepository" class="net.unicon.cas.addons.persondir.JsonBackedComplexStubPersonAttributeDao" init-method="init">
-	<constructor-arg index="0" value="file:/opt/cas/unicon/person-attributes.conf"/>
+	<constructor-arg index="0" value="file:/etc/cas/person-attributes.conf"/>
 </bean>
 
 <bean id="personAttributesChangeDetectingEventNotifier"
           class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
-          c:watchedResource="file:/opt/cas/unicon/person-attributes.conf"/>
+          c:watchedResource="file:/etc/cas/person-attributes.conf"/>
 
 <task:scheduler id="springScheduler" pool-size="3"/>
 
 <task:scheduled-tasks scheduler="springScheduler">
 	<task:scheduled ref="personAttributesChangeDetectingEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="5000"/>       
 </task:scheduled-tasks>
+```
+Or use more compact declaration with custom namespace support (available since version 1.3):
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xmlns:task="http://www.springframework.org/schema/task"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/task
+                           http://www.springframework.org/schema/task/spring-task.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons-1.3.xsd">
+
+    <cas:json-services-registry/>
+    
+    <task:scheduler id="springScheduler" pool-size="3"/>
+
+    <task:scheduled-tasks scheduler="springScheduler">
+	<task:scheduled ref="personAttributesChangeDetectingEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="5000"/>       
+    </task:scheduled-tasks>
+
+
+</beans>
 ```
