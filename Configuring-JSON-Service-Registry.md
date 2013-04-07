@@ -56,7 +56,7 @@ Or use more compact declaration with custom namespace support (available since v
                            http://unicon.net/schema/cas
                            http://unicon.net/schema/cas/cas-addons-1.3.xsd">
 
-<cas:json-services-registry/>
+    <cas:json-services-registry/>
 
 </beans>
 ```
