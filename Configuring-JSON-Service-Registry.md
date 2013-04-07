@@ -45,6 +45,22 @@
 </bean>
 ```
 
+Or use more compact declaration with custom namespace support (available since version 1.3):
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons-1.3.xsd">
+
+<cas:json-services-registry/>
+
+</beans>
+```
+
 * To add change notification support:
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
