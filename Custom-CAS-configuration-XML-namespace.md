@@ -40,6 +40,26 @@ This is equivalent of the following standard Spring bean declaration:
 </bean>
 ```
 
+### JSON Attribute Repository
+
+```xml
+<cas:json-attribute-repository/>
+```
+
+Note that the default location of a configuration file containing JSON blocks for principal attributes is `/etc/cas/person-attributes.conf`. If more explicit configuration of this file's location is desired, use this form:
+
+```xml
+<cas:json-attribute-repository config-file="file:/some/other/path/person-attributes.conf"/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="serviceRegistryDao" class="net.unicon.cas.addons.persondir.JsonBackedComplexStubPersonAttributeDao" 
+                              init-method="init">
+        <constructor-arg index="0" value="file:/some/other/path/person-attributes.conf"/>
+</bean>
+```
+
 ### Resource Change Detector
 
 ```xml
