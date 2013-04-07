@@ -88,6 +88,17 @@ This is equivalent of the following standard Spring bean declaration:
 <bean id="registeredServicesPolicies" class="net.unicon.cas.addons.serviceregistry.services.internal.DefaultRegisteredServicesPolicies"/>
 ```
 
+### Slf4j Inspektr AuditTrailManager
+
+```xml
+<cas:inspektr-log-files-audit-manager/>
+```
+
+This is equivalent of the following standard Spring bean declaration:
+```xml
+<bean id="auditTrailManager class="com.github.inspektr.audit.support.Slf4jLoggingAuditTrailManager"/>
+```
+
 ### Default Health Check Monitor
 
 ```xml
