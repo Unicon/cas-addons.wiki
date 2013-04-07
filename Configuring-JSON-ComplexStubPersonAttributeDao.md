@@ -57,7 +57,9 @@ Or use more compact declaration with custom namespace support (available since v
                            http://unicon.net/schema/cas
                            http://unicon.net/schema/cas/cas-addons-1.3.xsd">
 
-    <cas:json-services-registry/>
+    <cas:json-attribute-repository/>
+    
+    <cas:resource-change-detector id="personAttributesChangeDetectingEventNotifier" watched-resource="file:/etc/cas/person-attributes.conf"/>
     
     <task:scheduler id="springScheduler" pool-size="3"/>
 
