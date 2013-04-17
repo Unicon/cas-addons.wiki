@@ -43,7 +43,7 @@ cas-addons fixes both of these 'inconveniences' by providing a convenient extens
 	<task:scheduled ref="personAttributesChangeDetectingEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="5000"/>       
 </task:scheduled-tasks>
 ```
-Or use more compact declaration with custom namespace support (available since version 1.3):
+Or use more compact declaration with custom namespace support (available since version 1.4):
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -55,7 +55,7 @@ Or use more compact declaration with custom namespace support (available since v
                            http://www.springframework.org/schema/task
                            http://www.springframework.org/schema/task/spring-task.xsd
                            http://unicon.net/schema/cas
-                           http://unicon.net/schema/cas/cas-addons-1.3.xsd">
+                           http://unicon.net/schema/cas/cas-addons.xsd">
 
     <cas:json-attribute-repository/>
     
