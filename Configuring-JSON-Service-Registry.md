@@ -45,7 +45,7 @@
 </bean>
 ```
 
-Or use more compact declaration with custom namespace support (available since version 1.3):
+Or use more compact declaration with custom namespace support (available since version 1.4):
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -54,7 +54,7 @@ Or use more compact declaration with custom namespace support (available since v
        xsi:schemaLocation="http://www.springframework.org/schema/beans
                            http://www.springframework.org/schema/beans/spring-beans.xsd
                            http://unicon.net/schema/cas
-                           http://unicon.net/schema/cas/cas-addons-1.3.xsd">
+                           http://unicon.net/schema/cas/cas-addons.xsd">
 
     <cas:json-services-registry/>
 
