@@ -70,8 +70,8 @@ if you wish to plug in a different type of authorizer, just define a bean implem
         <evaluate expression="serviceAuthorizationAction"/>
         <evaluate expression="generateServiceTicketAction" />
         <transition on="success" to ="warn" />
-	<transition on="error" to="generateLoginTicket" />
-	<transition on="gateway" to="gatewayServicesManagementCheck" />
+        <transition on="error" to="generateLoginTicket" />
+        <transition on="gateway" to="gatewayServicesManagementCheck" />
     </action-state>
 
     ...
