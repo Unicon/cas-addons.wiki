@@ -61,20 +61,20 @@ if you wish to plug in a different type of authorizer, just define a bean implem
 </beans>
 ```
 
-### In WEB-INF/login-webflow.xml
+### In `WEB-INF/login-webflow.xml`
 
 ```xml
-...
+    ...
 
     <action-state id="generateServiceTicket">
-    <evaluate expression="serviceAuthorizationAction"/>
-    <evaluate expression="generateServiceTicketAction" />
+        <evaluate expression="serviceAuthorizationAction"/>
+        <evaluate expression="generateServiceTicketAction" />
         <transition on="success" to ="warn" />
 	<transition on="error" to="generateLoginTicket" />
 	<transition on="gateway" to="gatewayServicesManagementCheck" />
     </action-state>
 
-...
+    ...
 
     <end-state id="serviceAuthorizationFailureRedirectView" view="externalRedirect:${requestScope.authorizationFailureRedirectUrl}"/>
 
@@ -83,5 +83,5 @@ if you wish to plug in a different type of authorizer, just define a bean implem
         <transition to="serviceAuthorizationFailureRedirectView" on-exception="net.unicon.cas.addons.serviceregistry.services.authorization.RoleBasedServiceAuthorizationException"/>
     </global-transitions>
 
-<bean-import resource="spring-configuration/serviceAuthorizationContext.xml"/>
+    <bean-import resource="spring-configuration/serviceAuthorizationContext.xml"/>
 ```
