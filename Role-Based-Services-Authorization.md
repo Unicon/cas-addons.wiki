@@ -19,3 +19,21 @@ The service authorization action state is further parameterized with a strategy 
 
 </beans>
 ```
+
+if you wish to plug in a different type of authorizer, just define a bean implementing [RegisteredServiceAuthorizer](https://github.com/Unicon/cas-addons/blob/master/src/main/java/net/unicon/cas/addons/serviceregistry/services/authorization/RegisteredServiceAuthorizer.java) interface and set the `authorizer` attribute:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
+
+<bean id="myAuthorizer" class="com.mycompany.MyCustomAuthorizer"/>
+
+<cas:service-authorization-action authorizer="myAuthorizer"/>
+
+</beans>
+```
