@@ -13,3 +13,4 @@
 * [Capturing CAS server's events](wiki/CAS-server-events)
 * [Configuring services initiating SSO sessions](wiki/Configuring-services-initiating-SSO-sessions)
 * [Custom CAS configuration XML namespace](wiki/Custom-CAS-configuration-XML-namespace)
+* [Role Based Services Authorization](wiki/Role-Based-Services-Authorization)
