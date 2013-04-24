@@ -15,7 +15,7 @@ The service authorization action state is further parameterized with a strategy 
                            http://www.springframework.org/schema/beans/spring-beans.xsd
                            http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
 
-<cas:service-authorization-action/>
+    <cas:service-authorization-action/>
 
 </beans>
 ```
@@ -31,9 +31,9 @@ if you wish to plug in a different type of authorizer, just define a bean implem
                            http://www.springframework.org/schema/beans/spring-beans.xsd
                            http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
 
-<bean id="myAuthorizer" class="com.mycompany.MyCustomAuthorizer"/>
+    <bean id="myAuthorizer" class="com.mycompany.MyCustomAuthorizer"/>
 
-<cas:service-authorization-action authorizer="myAuthorizer"/>
+    <cas:service-authorization-action authorizer="myAuthorizer"/>
 
 </beans>
 ```
