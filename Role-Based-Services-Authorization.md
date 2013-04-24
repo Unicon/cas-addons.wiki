@@ -4,6 +4,29 @@ The service authorization action state is further parameterized with a strategy 
 
 ## Configuration
 
+Make sure that appropriate attribute repository is configured and linked to principal resolver(s).
+
+### In `servicesRegistry.conf`
+
+For each service configure `authzAttributes` and `unauthorizedRedirectUrl` within `extraAttributes`:
+
+```json
+{
+    "services":[
+        {
+            "id":1,
+            "serviceId":"https://my.super.service.example.com",
+	    "extraAttributes": {				
+	        "authzAttributes":{
+	            "memberOf":["group1", "group2"]
+	        },
+		"unauthorizedRedirectUrl":"https://unauthorized.example.com"
+	     }            
+        }
+    ]
+}
+```
+
 ### In `WEB-INF/spring-configuration/serviceAuthorizationContext.xml`
 
 ```xml
