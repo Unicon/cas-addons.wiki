@@ -67,4 +67,21 @@ To configure this resolver, simply add the bean definition to a list of credenti
 
 </beans>
 ```
-On the 
+On the hand, if you are OK with all the defaults and just want Stormpath authentication and default set of Stormpath Account attributes, the above AuthenticationManager bean definition could be reduced with a custom `cas` namespace element down to this one! :
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas 
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+
+    <cas:authentication-manager-with-stormpath-handler 
+         access-id="${stormpath.apiKey.id}"
+         secret-key="${stormpath.apiKey.secret}"
+         application-id="${stormpath.application.id}"/>
+
+</beans>
+```
