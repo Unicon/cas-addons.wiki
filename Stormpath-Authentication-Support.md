@@ -8,11 +8,15 @@ There is a `StormpathAuthenticationHandler` and a custom Spring XML `cas` namesp
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:cas="http://unicon.net/schema/cas"
-       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
-http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas 
+                           http://unicon.net/schema/cas/cas-addons.xsd">
 
     <cas:stormpath-authentication-handler 
          access-id="${stormpath.apiKey.id}"
          secret-key="${stormpath.apiKey.secret}"
          application-id="${stormpath.application.id}"/>
+
+</beans>
 ```
