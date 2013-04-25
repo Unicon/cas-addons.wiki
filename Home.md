@@ -4,7 +4,7 @@
 * [Configuring MongoDb Service Registry](wiki/Configuring-MongoDb-Service-Registry)
 * [Configuring JSON Person Directory Attributes](wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
-* [Configuring Stormpath Authentication Handler](wiki/Configuring-Stormpath-Authentication-Handler)
+* [Stormpath Authentication Support](wiki/Stormpath-Authentication-Support)
 * [Accept an Email Address as the User Id on Login](wiki/Accept-an-Email-Address-as-the-User-Id-on-Login)
 * [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
 * [Configuring custom unauthorized service redirect URL](wiki/Configuring-custom-redirect-URLs-for-unauthorized-services)
