@@ -20,3 +20,13 @@ There is a `StormpathAuthenticationHandler` and a custom Spring XML `cas` namesp
 
 </beans>
 ```
+
+There is also a `CredentialsToPrincipalResolver` implementation that fetches a set of Stormpath's `Account` attributes during Principal resolution and exposes them as regular CAS' Principal attributes Map. The fixed set of Stormpath's `Account` attributes exposed by this resolver implementation are:
+
+* `username`
+* `email`
+* `givenName`
+* `middleName`
+* `surname`
+* `status`
+* List of `groups`
