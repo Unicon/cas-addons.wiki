@@ -30,3 +30,41 @@ There is also a `CredentialsToPrincipalResolver` implementation that fetches a s
 * `surname`
 * `status`
 * List of `groups`
+
+To configure this resolver, simply add the bean definition to a list of credentialToPrincipalResolvers of the main `AuthenticationManager` bean. Here is the example of of the `AuthenticationManager` bean definition with StrompathAuthenticationHandler reference and `StormpathPrincipalResolver` along with other CAS defaults:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas 
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+
+    <cas:stormpath-authentication-handler 
+         access-id="${stormpath.apiKey.id}"
+         secret-key="${stormpath.apiKey.secret}"
+         application-id="${stormpath.application.id}"/>
+
+    <bean id="authenticationManager"
+          class="org.jasig.cas.authentication.AuthenticationManagerImpl">
+
+        <property name="credentialsToPrincipalResolvers">
+            <list>
+                <bean class="org.jasig.cas.authentication.principal.HttpBasedServiceCredentialsToPrincipalResolver"/>
+                <bean class="net.unicon.cas.addons.authentication.principal.StormpathPrincipalResolver"
+                      c:stormpathAuthenticationHandler-ref="stormpathAuthenticationHandler"/>
+            </list>
+        </property>
+        <property name="authenticationHandlers">
+            <list>
+                <bean class="org.jasig.cas.authentication.handler.support.HttpBasedServiceCredentialsAuthenticationHandler" p:httpClient-ref="httpClient" />
+                <ref local="stormpathAuthenticationHandler"/>
+            </list>
+        </property>
+    </bean>
+
+</beans>
+```
+
