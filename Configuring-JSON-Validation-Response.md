@@ -14,9 +14,11 @@ This is the lightweight JSON validation response for service tickets. The succes
 On the other hand, an unsuccessful validation attempt would return the following response:
 
 ```json
-authenticationFaluire: {
-	code:"xxx"
+{
+    authenticationFaluire: {
+        code:"xxx"
 	description:"xxx"
+    }
 }
 ```
 
