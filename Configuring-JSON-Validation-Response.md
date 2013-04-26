@@ -16,7 +16,7 @@ On the other hand, an unsuccessful validation attempt would return the following
 ```json
 {
     "authenticationFaluire": {
-        "code":"xxx"
+        "code":"xxx",
 	"description":"xxx"
     }
 }
