@@ -4,7 +4,7 @@ cas-addons fixes both of these 'inconveniences' by providing a convenient extens
 
 ### Configuration
 
-* Define an external JSON configuration file `/opt/cas/person-attributes.conf` in this example: 
+* Define an external JSON configuration file `/etc/cas/person-attributes.conf` in this example: 
 ```json
 	{
 	    "u1":{
