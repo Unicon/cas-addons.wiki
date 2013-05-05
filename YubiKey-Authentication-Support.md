@@ -12,5 +12,9 @@ There is a `YubiKeyAuthenticationHandler` that may be configures as such:
                            http://unicon.net/schema/cas 
                            http://unicon.net/schema/cas/cas-addons.xsd">
 
+   <bean class="net.unicon.cas.addons.authentication.strong.yubikey.YubiKeyAuthenticationHandler"
+	c:clientId="${stormpath.apiKey.id}"
+	c:secretKey="${stormpath.apiKey.secret}"/>
+
 </beans>
 ```
