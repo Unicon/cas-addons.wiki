@@ -18,3 +18,23 @@ There is a `YubiKeyAuthenticationHandler` that may be configures as such:
 
 </beans>
 ```
+
+By default, all YubiKey accounts for users are allowed to authenticate. If you wish to plug in a custom registry implementation that would determine which users are allowed to use their YubiKey accounts for authentication, you may plug in a custom implementation of the `net.unicon.cas.addons.authentication.strong.yubikey.YubiKeyAccountRegistry` that allows you to provide a mapping between usernames and YubiKey public keys. 
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas 
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+
+   
+   <bean class="net.unicon.cas.addons.authentication.strong.yubikey.YubiKeyAuthenticationHandler"
+	c:clientId="${stormpath.apiKey.id}"
+	c:secretKey="${stormpath.apiKey.secret}"
+        c:registry-ref="customYubiKeyAccountRegistry" />
+
+</beans>
+```
