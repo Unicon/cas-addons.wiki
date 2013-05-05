@@ -13,8 +13,8 @@ The `YubiKeyAuthenticationHandler` may be configured as such:
                            http://unicon.net/schema/cas/cas-addons.xsd">
 
    <bean class="net.unicon.cas.addons.authentication.strong.yubikey.YubiKeyAuthenticationHandler"
-	c:clientId="${stormpath.apiKey.id}"
-	c:secretKey="${stormpath.apiKey.secret}"/>
+	c:clientId="${yubikey.apiKey.id}"
+	c:secretKey="${yubikey.apiKey.secret}"/>
 
 </beans>
 ```
@@ -30,8 +30,8 @@ By default, all YubiKey accounts for users are allowed to authenticate. If you w
                            http://unicon.net/schema/cas/cas-addons.xsd">
    
    <bean class="net.unicon.cas.addons.authentication.strong.yubikey.YubiKeyAuthenticationHandler"
-	c:clientId="${stormpath.apiKey.id}"
-	c:secretKey="${stormpath.apiKey.secret}"
+	c:clientId="${yubikey.apiKey.id}"
+	c:secretKey="${yubikey.apiKey.secret}"
         c:registry-ref="customYubiKeyAccountRegistry" />
 
 </beans>
