@@ -5,6 +5,7 @@
 * [Configuring JSON Person Directory Attributes](wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
 * [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
 * [Stormpath Authentication Support](wiki/Stormpath-Authentication-Support)
+* [YubiKey Authentication Support](wiki/YubiKey-Authentication-Support)
 * [Accept an Email Address as the User Id on Login](wiki/Accept-an-Email-Address-as-the-User-Id-on-Login)
 * [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
 * [Configuring custom unauthorized service redirect URL](wiki/Configuring-custom-redirect-URLs-for-unauthorized-services)
