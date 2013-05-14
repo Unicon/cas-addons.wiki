@@ -97,9 +97,8 @@ Or use more compact declaration with custom namespace support (available since v
     <bean id="reloadadableServicesManagerSupressionAspect" class="net.unicon.cas.addons.serviceregistry.ReloadableServicesManagerSuppressionAspect"
           factory-method="aspectOf"/>
 
-    <bean id="registeredServicesChangeDetectingEventNotifier"
-          class="net.unicon.cas.addons.support.ResourceChangeDetectingEventNotifier"
-          c:watchedResource="file:/etc/cas/servicesRegistry.conf"/>
+    <cas:resource-change-detector id="registeredServicesChangeDetectingEventNotifier"
+                                  watched-resource="file:/etc/cas/servicesRegistry.conf"/>
 
     <task:scheduler id="springScheduler" pool-size="3"/>
 
