@@ -2,11 +2,11 @@ Since version `1.5` there is a facility in cas-addons that adds a coarse-grained
 
 The service authorization action state is further parameterized with a strategy `RegisteredServiceAuthorizer` API and a default implmentation is provided out of the box (which simply compares intersection of two sets of attributes and if any one value is matched, authorizes further processing)
 
-## Configuration
+# Configuration
 
 Make sure that appropriate attribute repository is configured and linked to principal resolver(s).
 
-### In `servicesRegistry.conf`
+## In `servicesRegistry.conf`
 
 For each service configure `authzAttributes` and `unauthorizedRedirectUrl` within `extraAttributes`:
 
@@ -27,7 +27,7 @@ For each service configure `authzAttributes` and `unauthorizedRedirectUrl` withi
 }
 ```
 
-### In `WEB-INF/spring-configuration/serviceAuthorizationContext.xml`
+## In `WEB-INF/spring-configuration/serviceAuthorizationContext.xml`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -61,7 +61,7 @@ if you wish to plug in a different type of authorizer, just define a bean implem
 </beans>
 ```
 
-### In `WEB-INF/login-webflow.xml`
+## In `WEB-INF/login-webflow.xml`
 
 ```xml
     ...
@@ -85,3 +85,9 @@ if you wish to plug in a different type of authorizer, just define a bean implem
 
     <bean-import resource="spring-configuration/serviceAuthorizationContext.xml"/>
 ```
+
+# See also
+
+* [Recorded webinar about experience implementing this feature at Fordham](https://unicon.adobeconnect.com/_a989300636/p6lj8afl7h3/), from which project this cas-addons code derives:
+* [Slideware](https://wiki.jasig.org/x/ERIoAw) from Jasig-Sakai conference at which solution presented:
+
