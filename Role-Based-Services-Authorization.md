@@ -27,7 +27,9 @@ For each service configure `authzAttributes` and `unauthorizedRedirectUrl` withi
 }
 ```
 
-## In `WEB-INF/spring-configuration/serviceAuthorizationContext.xml`
+## In `serviceAuthorizationContext.xml`
+
+In `WEB-INF/spring-configuration/serviceAuthorizationContext.xml`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -90,4 +92,3 @@ if you wish to plug in a different type of authorizer, just define a bean implem
 
 * [Recorded webinar about experience implementing this feature at Fordham](https://unicon.adobeconnect.com/_a989300636/p6lj8afl7h3/), from which project this cas-addons code derives:
 * [Slideware](https://wiki.jasig.org/x/ERIoAw) from Jasig-Sakai conference at which solution presented:
-
