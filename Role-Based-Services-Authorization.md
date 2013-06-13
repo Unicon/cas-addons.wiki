@@ -90,5 +90,5 @@ if you wish to plug in a different type of authorizer, just define a bean implem
 
 # See also
 
-* [Recorded webinar about experience implementing this feature at Fordham](https://unicon.adobeconnect.com/_a989300636/p6lj8afl7h3/), from which project this cas-addons code derives:
-* [Slideware](https://wiki.jasig.org/x/ERIoAw) from Jasig-Sakai conference at which solution presented:
+* [Recorded webinar about experience implementing this feature at Fordham](https://unicon.adobeconnect.com/_a989300636/p6lj8afl7h3/), from which project this cas-addons code derives
+* [Slideware](https://wiki.jasig.org/x/ERIoAw) from Jasig-Sakai conference at which solution presented
