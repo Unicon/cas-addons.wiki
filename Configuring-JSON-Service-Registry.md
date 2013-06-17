@@ -38,14 +38,6 @@
 ```
 
 * Define `serviceRegistryDao` bean in `deployerConfigContext`:
-```xml
-<bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" 
-          init-method="loadServices">
-          <constructor-arg index="0" value="file:/etc/cas/servicesRegistry.conf"/>
-</bean>
-```
-
-Or use more compact declaration with custom namespace support (available since version 1.4):
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -55,8 +47,12 @@ Or use more compact declaration with custom namespace support (available since v
                            http://www.springframework.org/schema/beans/spring-beans.xsd
                            http://unicon.net/schema/cas
                            http://unicon.net/schema/cas/cas-addons.xsd">
-
+    
+    <!-- This definition uses the default config file location of /etc/cas/registeredServices.conf --> 
     <cas:json-services-registry/>
+
+    <!-- Use this form to configure with different config file location -->
+    <!-- <cas:json-services-registry config-file="/opt/cas/otherConfigFile.json/> -->
 
 </beans>
 ```
@@ -81,22 +77,6 @@ Or use more compact declaration with custom namespace support (available since v
         <context:exclude-filter type="annotation" expression="org.springframework.stereotype.Repository"/>
     </context:component-scan>
 
-    <!-- This aspect is optional and it just aims to suppress 
-         the duplicate reloading of services from both cas-core and cas-addons. 
-         WARNING: this relies on a fairly advanced feature of AspectJ compile-time weaving of aspects 
-         and including the woven DefaultServicesManagerImpl class in cas-addons.jar, 
-         therefore including 2 versions of this class 
-         (one from cas-core jar and one from cas-addons jar) and is therefore highly dependent 
-         on the classloading strategy of the target container. 
-         That means that cas-core version could be loaded by the target ClassLoader 
-         first and thus canceling the effect of the aspect altogether. 
-         Please also note that if this happens, there is no harm in the core behavior 
-         of CAS server and cas-addons - it is just that CAS default reloading cron job 
-         will periodically reload the services, in addition to cas-addons on-demand 
-         change-detecting reloading behavior -->
-    <bean id="reloadadableServicesManagerSupressionAspect" class="net.unicon.cas.addons.serviceregistry.ReloadableServicesManagerSuppressionAspect"
-          factory-method="aspectOf"/>
-
     <cas:resource-change-detector id="registeredServicesChangeDetectingEventNotifier"
                                   watched-resource="file:/etc/cas/servicesRegistry.conf"/>
 
@@ -105,5 +85,25 @@ Or use more compact declaration with custom namespace support (available since v
     <task:scheduled-tasks scheduler="springScheduler">        
         <task:scheduled ref="registeredServicesChangeDetectingEventNotifier" method="notifyOfTheResourceChangeEventIfNecessary" fixed-delay="2000"/>
     </task:scheduled-tasks>
+</beans>
+```
+
+* To disable default CAS' registered services reloading and rely solely on cas-addons' resource change detection notification reloading behavior:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+    
+    ...
+
+    <cas:disable-default-registered-services-reloading/>
+
+    ...
+
 </beans>
 ```
