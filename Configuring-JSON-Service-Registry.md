@@ -52,7 +52,7 @@
     <cas:json-services-registry/>
 
     <!-- Use this form to configure with different config file location -->
-    <!-- <cas:json-services-registry config-file="/opt/cas/otherConfigFile.json/> -->
+    <!-- <cas:json-services-registry config-file="/opt/cas/otherConfigFile.json"/> -->
 
 </beans>
 ```
