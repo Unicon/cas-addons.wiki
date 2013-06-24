@@ -88,7 +88,7 @@
 </beans>
 ```
 
-* To disable default CAS' registered services reloading and rely solely on cas-addons' resource change detection notification reloading behavior:
+* To disable default CAS' registered services reloading and rely solely on cas-addons' resource change detection notification reloading behavior (available since version `1.5.3`):
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
