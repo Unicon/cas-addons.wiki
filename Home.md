@@ -1,17 +1,1 @@
 This is the cas-addons documentation wiki. Use navigational links on the right hand side to locate a topic of interest.
-
-* [Configuring JSON Service Registry](wiki/Configuring-JSON-Service-Registry)
-* [Configuring MongoDb Service Registry](wiki/Configuring-MongoDb-Service-Registry)
-* [Configuring JSON Person Directory Attributes](wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
-* [Configuring JSON Validation Response](wiki/Configuring-JSON-Validation-Response)
-* [Stormpath Authentication Support](wiki/Stormpath-Authentication-Support)
-* [YubiKey Authentication Support](wiki/YubiKey-Authentication-Support)
-* [Accept an Email Address as the User Id on Login](wiki/Accept-an-Email-Address-as-the-User-Id-on-Login)
-* [Configuring ShiroHashServicePasswordEncoder](wiki/Configuring-ShiroHashServicePasswordEncoder)
-* [Configuring custom unauthorized service redirect URL](wiki/Configuring-custom-redirect-URLs-for-unauthorized-services)
-* [Active SSO Sessions Report](wiki/Active-SSO-Sessions-Report)
-* [Authenticated Principal in Generic Success Login View](wiki/Authenticated-Principal-in-Generic-Success-Login-View)
-* [Capturing CAS server's events](wiki/CAS-server-events)
-* [Configuring services initiating SSO sessions](wiki/Configuring-services-initiating-SSO-sessions)
-* [Custom CAS configuration XML namespace](wiki/Custom-CAS-configuration-XML-namespace)
-* [Role Based Services Authorization](wiki/Role-Based-Services-Authorization)

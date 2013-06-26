@@ -1,5 +1,7 @@
 ### Table of Contents
 
+[Home](https://github.com/Unicon/cas-addons/wiki)
+
 * [[Configuring JSON Service Registry]]
 * [[Configuring MongoDb Service Registry]]
 * [[Configuring JSON Person Directory Attributes]]
