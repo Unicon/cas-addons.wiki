@@ -2,7 +2,7 @@
 
 [Home](https://github.com/Unicon/cas-addons/wiki)
 
-* [gg [Configuring JSON Service Registry]]
+* [[Configuring JSON Service Registr]]
 * [[Configuring MongoDb Service Registry]]
 * [[Configuring JSON Person Directory Attributes]]
 * [[Configuring JSON Validation Response]]
