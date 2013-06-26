@@ -2,7 +2,7 @@
 
 [Home](https://github.com/Unicon/cas-addons/wiki)
 
-* [JSON Services Registry](Configuring JSON Service Registry)
+* [JSON Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Service Registry)
 
 * [MongoDB Services Registry](wiki/Configuring MongoDb Service Registry)
 * [JSON Person Directory](wiki/Configuring JSON Person Directory Attributes)
