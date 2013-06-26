@@ -3,7 +3,7 @@
 [Home](https://github.com/Unicon/cas-addons/wiki)
 
 * [JSON Services Registry](wiki/Configuring JSON Service Registry)
-* [MongoDB Services Registry]](wiki/Configuring MongoDb Service Registry)
+* [MongoDB Services Registry](wiki/Configuring MongoDb Service Registry)
 * [[Configuring JSON Person Directory Attributes]]
 * [[Configuring JSON Validation Response]]
 * [[Stormpath Authentication Support]]
