@@ -5,7 +5,7 @@
 * [JSON Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Service Registry)
 
 * [MongoDB Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring MongoDb Service Registry)
-* [JSON Person Directory](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Person Directory Attributes)
+* [JSON Person Directory](https://github.com/Unicon/cas-addons/wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
 * [JSON Ticket Validation Response](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Validation Response)
 * [[Stormpath Authentication Support]]
 * [[YubiKey Authentication Support]]
