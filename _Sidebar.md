@@ -16,5 +16,5 @@
 * [Principal in successful login view](wiki/Authenticated Principal in Generic Success Login View)
 * [CAS server events](wiki/Capturing CAS server's events)
 * [Services initiating SSO sessions](wiki/Configuring services initiating SSO sessions)
-* [CAS configuration XML namespace](wiki/Custom CAS configuration XML namespace)
+* [CAS configuration XML namespace](wiki/Custom-CAS-configuration-XML-namespace)
 * [[Role Based Services Authorization]]
