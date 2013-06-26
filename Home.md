@@ -1,4 +1,4 @@
-### cas-addons documentation
+This is the cas-addons documentation wiki. Use navigational links on the right hand side to locate a topic of interest.
 
 * [Configuring JSON Service Registry](wiki/Configuring-JSON-Service-Registry)
 * [Configuring MongoDb Service Registry](wiki/Configuring-MongoDb-Service-Registry)
