@@ -4,17 +4,17 @@
 
 * [JSON Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Service Registry)
 
-* [MongoDB Services Registry](wiki/Configuring MongoDb Service Registry)
-* [JSON Person Directory](wiki/Configuring JSON Person Directory Attributes)
-* [JSON Ticket Validation Response](wiki/Configuring JSON Validation Response)
+* [MongoDB Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring MongoDb Service Registry)
+* [JSON Person Directory](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Person Directory Attributes)
+* [JSON Ticket Validation Response](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Validation Response)
 * [[Stormpath Authentication Support]]
 * [[YubiKey Authentication Support]]
-* [Email Address as uid](wiki/Accept an Email Address as the User Id on Login)
-* [ShiroHashServicePasswordEncoder](wiki/Configuring ShiroHashServicePasswordEncoder)
-* [Custom service unauthorized URL](wiki/Configuring custom unauthorized service redirect URL)
+* [Email Address as uid](https://github.com/Unicon/cas-addons/wiki/Accept an Email Address as the User Id on Login)
+* [ShiroHashServicePasswordEncoder](https://github.com/Unicon/cas-addons/wiki/Configuring ShiroHashServicePasswordEncoder)
+* [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring custom unauthorized service redirect URL)
 * [[Active SSO Sessions Report]]
-* [Principal in successful login view](wiki/(Authenticated Principal in Generic Success Login View)
-* [CAS server events](wiki/Capturing CAS server's events)
-* [Services initiating SSO sessions](wiki/Configuring services initiating SSO sessions)
-* [CAS configuration XML namespace](wiki/Custom-CAS-configuration-XML-namespace)
+* [Principal in successful login view](https://github.com/Unicon/cas-addons/wiki/(Authenticated Principal in Generic Success Login View)
+* [CAS server events](https://github.com/Unicon/cas-addons/wiki/Capturing CAS server's events)
+* [Services initiating SSO sessions](https://github.com/Unicon/cas-addons/wiki/Configuring services initiating SSO sessions)
+* [CAS configuration XML namespace](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace)
 * [[Role Based Services Authorization]]
