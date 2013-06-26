@@ -11,7 +11,7 @@
 * [[YubiKey Authentication Support]]
 * [Email Address as uid](https://github.com/Unicon/cas-addons/wiki/Accept an Email Address as the User Id on Login)
 * [ShiroHashServicePasswordEncoder](https://github.com/Unicon/cas-addons/wiki/Configuring ShiroHashServicePasswordEncoder)
-* [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring custom unauthorized service redirect URL)
+* [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring-custom-redirect-urls-for-unauthorized-services)
 * [[Active SSO Sessions Report]]
 * [Principal in successful login view](https://github.com/Unicon/cas-addons/wiki/(Authenticated Principal in Generic Success Login View)
 * [CAS server events](https://github.com/Unicon/cas-addons/wiki/Capturing CAS server's events)
