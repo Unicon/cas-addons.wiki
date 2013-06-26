@@ -14,7 +14,7 @@
 * [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring-custom-redirect-urls-for-unauthorized-services)
 * [[Active SSO Sessions Report]]
 * [Principal in successful login view](https://github.com/Unicon/cas-addons/wiki/Authenticated-Principal-in-Generic-Success-Login-View)
-* [CAS server events](https://github.com/Unicon/cas-addons/wiki/Capturing CAS server's events)
+* [CAS server events](https://github.com/Unicon/cas-addons/wiki/CAS-server-events)
 * [Services initiating SSO sessions](https://github.com/Unicon/cas-addons/wiki/Configuring services initiating SSO sessions)
 * [CAS configuration XML namespace](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace)
 * [[Role Based Services Authorization]]
