@@ -63,7 +63,8 @@ This is equivalent of the following standard Spring bean declaration:
 ### Resource Change Detector
 
 ```xml
-<cas:resource-change-detector id="registeredServicesChangeDetector" watched-resource="file:/etc/cas/servicesRegistry.conf"/>
+<cas:resource-change-detector id="registeredServicesChangeDetector" 
+    watched-resource="file:/etc/cas/servicesRegistry.conf"/>
 ```
 
 This is equivalent of the following standard Spring bean declaration:
