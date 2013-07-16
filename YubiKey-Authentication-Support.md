@@ -48,9 +48,27 @@ By default, all YubiKey accounts for users are allowed to authenticate. If you w
                            http://unicon.net/schema/cas/cas-addons.xsd">
    
    <cas:yubikey-authentication-handler 
-        client-id="1" 
-        secret-key="test" 
-        account-registry="yubikeyAccountRegistry"/>
+        client-id="${yubikey.apiKey.id}" 
+        secret-key="${yubikey.apiKey.secret}"/>
+ 
+</beans>
+```
+
+or
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas 
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+   
+   <cas:yubikey-authentication-handler 
+        client-id="${yubikey.apiKey.id}" 
+        secret-key="${yubikey.apiKey.secret}" 
+        account-registry="customYubiKeyAccountRegistry"/>
 
 </beans>
 ```
