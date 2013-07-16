@@ -48,9 +48,9 @@ By default, all YubiKey accounts for users are allowed to authenticate. If you w
                            http://unicon.net/schema/cas/cas-addons.xsd">
    
    <cas:yubikey-authentication-handler 
-client-id="1" 
-secret-key="test" 
-account-registry="yubikeyAccountRegistry"/>
+        client-id="1" 
+        secret-key="test" 
+        account-registry="yubikeyAccountRegistry"/>
 
 </beans>
 ```
