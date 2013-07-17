@@ -12,7 +12,8 @@
             "enabled":true,
             "ssoEnabled":true,
             "anonymousAccess":false,
-            "evaluationOrder":1
+            "evaluationOrder":1,
+            "allowedAttributes":["uid", "mail"]
         },
 
         {
