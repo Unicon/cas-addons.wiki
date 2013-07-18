@@ -1,8 +1,6 @@
-This is the cas-addons documentation wiki. Use navigational links on the right hand side to locate a topic of interest.
+This is the cas-addons documentation wiki.
 
 ### Table of Contents
-
-[Home](https://github.com/Unicon/cas-addons/wiki)
 
 * [JSON Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Service Registry)
 
