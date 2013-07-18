@@ -18,3 +18,4 @@ This is the cas-addons documentation wiki.
 * [Services initiating SSO sessions](https://github.com/Unicon/cas-addons/wiki/Configuring services initiating SSO sessions)
 * [CAS configuration XML namespace](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace)
 * [[Role Based Services Authorization]]
+* [AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AcceptUsersAuthenticationHandler-with-a-custom-XML-element)
