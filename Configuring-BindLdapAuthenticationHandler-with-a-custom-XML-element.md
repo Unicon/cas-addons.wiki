@@ -20,4 +20,36 @@ A minimal bean definition which produces an instance of `BindLdapAuthenticationH
 
 </beans>                                                  
 ```
-(Note: `id` attribute is optional)
+(Note: `id` attribute is optional; `is-pooled` attribute's default value is `false`; `ignore-partial-result-exception` attribute's default value is `true`)
+
+A complete configuration with all the attributes and ldap environment properties looks like this:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+
+   <cas:bind-ldap-authentication-handler id="ldapAuthnHandler"
+                                          user-dn="user"
+                                          password="pass"
+                                          urls="ldaps://ldap1, ldaps://ldap2"
+                                          filter="sAMAccountName=%u"
+                                          search-base="OU=users"
+                                          is-pooled="false"
+                                          ignore-partial-result-exception="true">
+
+        <cas:ldap-properties>
+            <cas:ldap-prop key="com.sun.jndi.ldap.connect.timeout" value="3000"/>
+            <cas:ldap-prop key="com.sun.jndi.ldap.read.timeout" value="3000"/>
+            <cas:ldap-prop key="java.naming.security.authentication" value="simple"/>
+            <cas:ldap-prop key="java.naming.referral" value="follow"/>
+        </cas:ldap-properties>
+
+    </cas:bind-ldap-authentication-handler>
+
+</beans>                                                  
+```
