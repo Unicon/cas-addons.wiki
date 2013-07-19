@@ -3,5 +3,21 @@ Since version `1.6` there is a custom element in cas-addons XML schema for confi
 A minimal bean definition which produces an instance of `BindLdapAuthenticationHandler` looks like this:
 
 ```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons.xsd">
 
+   <cas:bind-ldap-authentication-handler id="ldapAuthnHandler"
+                                          user-dn="user"
+                                          password="pass"
+                                          urls="ldaps://ldap1, ldaps://ldap2"
+                                          filter="sAMAccountName=%u"
+                                          search-base="OU=users"/>
+
+</beans>                                                  
 ```
+(Note: `id` attribute is optional)
