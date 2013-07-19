@@ -1,3 +1,4 @@
+## `JsonServiceRegistryDao`
 * Create JSON configuration file `servicesRegistry.conf` and put it in `/etc/cas`. Example services definitions:
 ```json
 {
@@ -105,6 +106,30 @@
     <cas:disable-default-registered-services-reloading/>
 
     ...
+
+</beans>
+```
+## `ReadWriteJsonServiceRegistryDao`
+The `JsonServiceRegistryDao` forces the CAS Services Management web interface to only be available in read-only mode. All changes made via this management interface using this implementation are only kept in memory and not written back out to the file. This of course means that adopters would be able to review the changes made to the JSON configuration file, yet actual changes would have to be manually or otherwise entered into the file directly.
+
+There exists an alternative implementation of the CAS service registry, `ReadWriteJsonServiceRegistryDao` which effectively extends the `JsonServiceRegistryDao` to allow for write-operations, such that manual editions of the file would no longer be the only way to add service definitions. 
+
+The configuration closely mimics the existing setup:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://unicon.net/schema/cas
+                           http://unicon.net/schema/cas/cas-addons.xsd">
+    
+    <!-- This definition uses the default config file location of /etc/cas/registeredServices.conf --> 
+    <cas:readwrite-json-services-registry/>
+
+    <!-- Use this form to configure with different config file location -->
+    <!-- <cas:readwrite-json-services-registry/ config-file="/opt/cas/otherConfigFile.json"/> -->
 
 </beans>
 ```
