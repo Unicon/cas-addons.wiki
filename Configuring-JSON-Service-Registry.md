@@ -112,7 +112,7 @@
 ## `ReadWriteJsonServiceRegistryDao`
 The `JsonServiceRegistryDao` forces the CAS Services Management web interface to only be available in read-only mode. All changes made via this management interface using this implementation are only kept in memory and not written back out to the file. This of course means that adopters would be able to review the changes made to the JSON configuration file, yet actual changes would have to be manually or otherwise entered into the file directly.
 
-There exists an alternative implementation of the CAS service registry, `ReadWriteJsonServiceRegistryDao` which effectively extends the `JsonServiceRegistryDao` to allow for write-operations, such that manual editions of the file would no longer be the only way to add service definitions. 
+As of version `1.6` there exists an alternative implementation of the CAS service registry, `ReadWriteJsonServiceRegistryDao` which effectively extends the `JsonServiceRegistryDao` to allow for write-operations, such that manual editions of the file would no longer be the only way to add service definitions. 
 
 The configuration closely mimics the existing setup:
 
