@@ -114,7 +114,7 @@ The `JsonServiceRegistryDao` forces the CAS Services Management web interface to
 
 As of version `1.6` there exists an alternative implementation of the CAS service registry, `ReadWriteJsonServiceRegistryDao` which effectively extends the `JsonServiceRegistryDao` to allow for write-operations, such that manual editions of the file would no longer be the only way to add service definitions. 
 
-The configuration closely mimics the existing setup:
+To create `ReadWriteJsonServiceRegistryDao` bean, simply add `read-write="true"` attribute to the configuration element:
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -126,10 +126,10 @@ The configuration closely mimics the existing setup:
                            http://unicon.net/schema/cas/cas-addons.xsd">
     
     <!-- This definition uses the default config file location of /etc/cas/registeredServices.conf --> 
-    <cas:readwrite-json-services-registry/>
+    <cas:json-services-registry read-write="true"/>
 
     <!-- Use this form to configure with different config file location -->
-    <!-- <cas:readwrite-json-services-registry/ config-file="/opt/cas/otherConfigFile.json"/> -->
+    <!-- <cas:readwrite-json-services-registry read-write="true" config-file="/opt/cas/otherConfigFile.json"/> -->
 
 </beans>
 ```
