@@ -19,3 +19,4 @@ This is the cas-addons documentation wiki.
 * [CAS configuration XML namespace](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace)
 * [[Role Based Services Authorization]]
 * [AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AcceptUsersAuthenticationHandler-with-a-custom-XML-element)
+* [BindLdapAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-BindLdapAuthenticationHandler-with-a-custom-XML-element)
