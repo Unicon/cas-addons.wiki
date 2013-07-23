@@ -4,7 +4,7 @@ As of `1.7`, there exists a `NamedStubPersonAttributeDao` that is able to dynami
 
 ## Example Configuration
 
-###NamedStubPersonAttributeDao
+###`NamedStubPersonAttributeDao`
 ```
  <bean id="attributeRepositoryStatic" classss="net.unicon.cas.addons.persondir.NamedStubPersonAttributeDao"
        p:backingMap-ref="attrRepoBackingMap" />
