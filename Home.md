@@ -20,3 +20,4 @@ This is the cas-addons documentation wiki.
 * [[Role Based Services Authorization]]
 * [AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AcceptUsersAuthenticationHandler-with-a-custom-XML-element)
 * [BindLdapAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-BindLdapAuthenticationHandler-with-a-custom-XML-element)
+* [Ticket ID generator by host name](https://github.com/Unicon/cas-addons/wiki/Ticket-ID-generator-based-on-host-name)
