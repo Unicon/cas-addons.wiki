@@ -6,7 +6,7 @@ As of `1.7`, there exists a `NamedStubPersonAttributeDao` that is able to dynami
 
 ###`NamedStubPersonAttributeDao`
 ```
- <bean id="attributeRepositoryStatic" classss="net.unicon.cas.addons.persondir.NamedStubPersonAttributeDao"
+<bean id="attributeRepositoryStatic" classss="net.unicon.cas.addons.persondir.NamedStubPersonAttributeDao"
        p:backingMap-ref="attrRepoBackingMap" />
 
 <util:map id="attrRepoBackingMap">
@@ -24,3 +24,4 @@ As of `1.7`, there exists a `NamedStubPersonAttributeDao` that is able to dynami
             </list>
     </property>
 </bean>
+```
