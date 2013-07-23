@@ -21,3 +21,4 @@ This is the cas-addons documentation wiki.
 * [AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AcceptUsersAuthenticationHandler-with-a-custom-XML-element)
 * [BindLdapAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-BindLdapAuthenticationHandler-with-a-custom-XML-element)
 * [Ticket ID generator by host name](https://github.com/Unicon/cas-addons/wiki/Ticket-ID-generator-based-on-host-name)
+* [Named [Username Aware] Stub Person Attribute DAO](https://github.com/Unicon/cas-addons/wiki/Named-%5BUsername-Aware%5D-Stub-Person-Attribute-DAO)
