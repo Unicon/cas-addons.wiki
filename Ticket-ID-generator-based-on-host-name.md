@@ -7,3 +7,21 @@ As of `1.6`, there exists a `HostNameBasedUniqueTicketIdGenerator` that is able 
 * If the CAS node name is `cas-01.sso.edu` then, the suffix determined would just be `cas-01`
 * If the CAS node name is `cas-01` then, the suffix determined would just be `cas-01`
 
+## Configuration
+In `uniqueIdGenerators.xml`, adjust the following settings:
+
+```
+<bean id="ticketGrantingTicketUniqueIdGenerator" class="net.unicon.cas.addons.ticket.internal.HostNameBasedUniqueTicketIdGenerator"
+        c:maxLength="50"  />
+
+<bean id="serviceTicketUniqueIdGenerator" class="net.unicon.cas.addons.ticket.internal.HostNameBasedUniqueTicketIdGenerator"
+        c:maxLength="20" />
+
+<bean id="loginTicketUniqueIdGenerator" class="net.unicon.cas.addons.ticket.internal.HostNameBasedUniqueTicketIdGenerator"
+        c:maxLength="30" />
+    	
+<bean id="proxy20TicketUniqueIdGenerator" class="net.unicon.cas.addons.ticket.internal.HostNameBasedUniqueTicketIdGenerator"
+        c:maxLength="20" />
+```
+
+Note: the auto-configuration of the `suffix`  is *only* activated if the `suffix` parameter of the `HostNameBasedUniqueTicketIdGenerator` is left blank. 
