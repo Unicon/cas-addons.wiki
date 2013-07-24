@@ -21,19 +21,30 @@ This is the cas-addons documentation wiki.
 
 #### Version 1.0.2
 * [ShiroHashServicePasswordEncoder](https://github.com/Unicon/cas-addons/wiki/Configuring ShiroHashServicePasswordEncoder)
-* [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring-custom-redirect-urls-for-unauthorized-services)
 
-
-* [[YubiKey Authentication Support]]
-
-
+#### Version 1.0.4
 * [[Active SSO Sessions Report]]
 
+#### Version 1.0.5
+* [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring-custom-redirect-urls-for-unauthorized-services)
+
+#### Version 1.1
 * [CAS server events](https://github.com/Unicon/cas-addons/wiki/CAS-server-events)
+
+#### Version 1.2
 * [Services initiating SSO sessions](https://github.com/Unicon/cas-addons/wiki/Configuring services initiating SSO sessions)
+
+#### Version 1.3
 * [CAS configuration XML namespace](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace)
+
+#### Version 1.5
+* [[YubiKey Authentication Support]]
 * [[Role Based Services Authorization]]
+
+#### Version 1.6
 * [AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AcceptUsersAuthenticationHandler-with-a-custom-XML-element)
 * [BindLdapAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-BindLdapAuthenticationHandler-with-a-custom-XML-element)
+
+#### Version 1.7 (not released yet)
 * [Ticket ID generator by host name](https://github.com/Unicon/cas-addons/wiki/Ticket-ID-generator-based-on-host-name)
 * [Named [Username Aware] Stub Person Attribute DAO](https://github.com/Unicon/cas-addons/wiki/Named-%5BUsername-Aware%5D-Stub-Person-Attribute-DAO)
