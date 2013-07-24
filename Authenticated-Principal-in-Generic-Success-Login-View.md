@@ -1,4 +1,4 @@
-If there is a use case that requires an access to the current authenticated principal in the generic success login view, here's one way to do that, relatively painlessly.  This feature is available in cas-addons `1.0.5`.
+If there is a use case that requires an access to the current authenticated principal in the generic success login view, here's one way to do that, relatively painlessly.
 
 Follow these steps in your CAS maven overlay:
 
@@ -7,7 +7,7 @@ Follow these steps in your CAS maven overlay:
 <dependency>
 	<groupId>net.unicon.cas</groupId>
         <artifactId>cas-addons</artifactId>
-        <version>1.0.5</version>
+        <version>${cas.addons.version}</version>
 </dependency>
 ```
 
