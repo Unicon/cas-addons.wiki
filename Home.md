@@ -2,18 +2,33 @@ This is the cas-addons documentation wiki.
 
 ### Table of Contents
 
+#### Version 0.5
 * [JSON Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Service Registry)
+* [Principal in successful login view](https://github.com/Unicon/cas-addons/wiki/Authenticated-Principal-in-Generic-Success-Login-View)
 
-* [MongoDB Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring MongoDb Service Registry)
-* [JSON Person Directory](https://github.com/Unicon/cas-addons/wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
+#### Version 0.6
 * [JSON Ticket Validation Response](https://github.com/Unicon/cas-addons/wiki/Configuring JSON Validation Response)
-* [[Stormpath Authentication Support]]
-* [[YubiKey Authentication Support]]
 * [Email Address as uid](https://github.com/Unicon/cas-addons/wiki/Accept an Email Address as the User Id on Login)
+
+#### Version 0.7
+* [JSON Person Directory](https://github.com/Unicon/cas-addons/wiki/Configuring-JSON-ComplexStubPersonAttributeDao)
+
+#### Version 0.8
+* [[Stormpath Authentication Support]]
+
+#### Version 1.0.1
+* [MongoDB Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring MongoDb Service Registry)
+
+#### Version 1.0.2
 * [ShiroHashServicePasswordEncoder](https://github.com/Unicon/cas-addons/wiki/Configuring ShiroHashServicePasswordEncoder)
 * [Custom service unauthorized URL](https://github.com/Unicon/cas-addons/wiki/Configuring-custom-redirect-urls-for-unauthorized-services)
+
+
+* [[YubiKey Authentication Support]]
+
+
 * [[Active SSO Sessions Report]]
-* [Principal in successful login view](https://github.com/Unicon/cas-addons/wiki/Authenticated-Principal-in-Generic-Success-Login-View)
+
 * [CAS server events](https://github.com/Unicon/cas-addons/wiki/CAS-server-events)
 * [Services initiating SSO sessions](https://github.com/Unicon/cas-addons/wiki/Configuring services initiating SSO sessions)
 * [CAS configuration XML namespace](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace)
