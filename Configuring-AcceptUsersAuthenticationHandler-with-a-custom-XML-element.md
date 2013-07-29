@@ -21,3 +21,12 @@ A bean definition using custom namespace element looks like this (note: the `id`
 ```
 
 which is more domain specific, and adds the benefits of using XML schema validation and auto-completion tooling.
+
+To configure an `AuthenticationManager` with all the default components and this authentication handler use the following configuration element:
+
+```xml
+<cas:authentication-manager-with-accept-users-handler>
+        <cas:user name="user1" password="pass1"/>
+        <cas:user name="user2" password="pass2"/>
+</cas:authentication-manager-with-accept-users-handler>
+```
