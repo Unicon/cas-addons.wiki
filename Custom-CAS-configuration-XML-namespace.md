@@ -40,6 +40,21 @@ This is equivalent of the following standard Spring bean declaration:
 </bean>
 ```
 
+Except you almost certainly want to externalize that path to a `cas.properties` property value, so what you really want is
+ 
+```xml
+<cas:json-services-registry config-file="${service.registry.config.location:file:/etc/cas/registeredServices.conf}"/>
+```
+
+Which is equivalent to 
+
+```xml
+<bean id="serviceRegistryDao" class="net.unicon.cas.addons.serviceregistry.JsonServiceRegistryDao" 
+                              init-method="loadServices">
+        <constructor-arg index="0" value="${service.registry.config.location:file:/etc/cas/registeredServices.conf}"/>
+</bean>
+```
+
 ### JSON Attribute Repository
 
 ```xml
@@ -58,6 +73,12 @@ This is equivalent of the following standard Spring bean declaration:
                               init-method="init">
         <constructor-arg index="0" value="file:/some/other/path/person-attributes.conf"/>
 </bean>
+```
+
+And likewise, what you probably really want is to externalize this path into a `cas.properties` path, so
+
+```xml
+<cas:json-attribute-repository config-file="${person.attributes.config.location:file:/etc/cas/person-attributes.conf}"/>
 ```
 
 ### Resource Change Detector
