@@ -50,3 +50,4 @@ This is the cas-addons documentation wiki.
 * [Named [Username Aware] Stub Person Attribute DAO](https://github.com/Unicon/cas-addons/wiki/Named-%5BUsername-Aware%5D-Stub-Person-Attribute-DAO)
 * [AuthenticationManager with AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-AcceptUsersAuthenticationHandler)
 * [AuthenticationManager with BindLdapAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-BindLdapAuthenticationHandler)
+* [Disabling SAML namespaces from assertions](https://github.com/Unicon/cas-addons/wiki/Disabling-SAML-namespaces-from-assertions)
