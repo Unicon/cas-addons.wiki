@@ -18,7 +18,7 @@ In response to `/samlValidate` requests, the CAS 3.5 release line produces SAML 
 ...
 ```
 
-CAS v3.4 compliant applications that consume SAML assertions manually without the use of an official CAS client may run into issues with parsing namespaces. To CAS 3.4 compliant assertions, there exists a facility in `cas-addons` as of `v1.7` that can support such applications.
+CAS v3.4 compliant applications that consume SAML assertions manually without the use of an official CAS client may run into issues with parsing namespaces. To generate CAS 3.4 compliant assertions, there exists a facility in `cas-addons` as of `v1.7` that can support such applications by removing the namespace element.
 
 Modify CAS with the following changes:
 
