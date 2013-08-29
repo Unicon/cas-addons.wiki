@@ -1,4 +1,4 @@
-Version `1.8` introduces the ability to remove `perf4j` library facilities (if not used) from CAS server by way of modifying CAS server Maven war overlay. These facilities include the perf4j library jar, perf4j log4j appenders includede by default in CAS server, and CAS' implementation of AspectJ aspect using perf4j library to time some internal CAS server side code execution paths. To remove those components, follow the following checklist:
+Version `1.8` introduces the ability to remove `perf4j` library facilities (if not used) from CAS server by way of modifying CAS server Maven war overlay. These facilities include the perf4j library jar, perf4j log4j appenders included by default in CAS server, and CAS' implementation of AspectJ aspect using perf4j library to time some internal CAS server side code execution paths. To remove those components, follow the following checklist:
 
 ### Remove perf4 library jar from final CAS war
 
