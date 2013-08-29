@@ -70,3 +70,21 @@ In `pom.xml` of your overlay add the following exclude in the `maven-war-plugin`
         <appender-ref ref="CoalescingStatistics"/>
     </logger>
 ```
+
+### Remove TimingAspect from the final CAS' application context
+
+Add the following bean definition to the application context in your CAS war overlay:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd
+       http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
+
+    <cas:disable-perf4j-timing-aspect/>
+
+</beans>
+```
