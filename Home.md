@@ -51,3 +51,6 @@ This is the cas-addons documentation wiki.
 * [AuthenticationManager with AcceptUsersAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-AcceptUsersAuthenticationHandler)
 * [AuthenticationManager with BindLdapAuthenticationHandler custom XML namespace element](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-BindLdapAuthenticationHandler)
 * [Disabling SAML namespaces from assertions](https://github.com/Unicon/cas-addons/wiki/Disabling-SAML-namespaces-from-assertions)
+
+#### Version 1.8 (Not released yet)
+* [Disabling CAS' perf4j facilities](https://github.com/Unicon/cas-addons/wiki/Disable-CAS'-perf4-facilities)
