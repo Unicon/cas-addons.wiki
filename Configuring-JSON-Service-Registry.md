@@ -39,7 +39,7 @@
 }
 ```
 
-* Define `serviceRegistryDao` bean in `deployerConfigContext`:
+* Define a bean using custom XML config element from cas-addons XML schema which would produce a bean with `serviceRegistryDao` id in `deployerConfigContext`:
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
