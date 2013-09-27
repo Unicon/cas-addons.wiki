@@ -27,6 +27,14 @@ For each service configure `authzAttributes` and `unauthorizedRedirectUrl` withi
 }
 ```
 
+The authorization rules, as is shown above, are defined per service inside the service registry config file. The `authzAttributes` defines the list of attribute names and values that are required for the principal to carry, in order to have access to the application. This means that a service ticket is only granted for the application is the principal is ascribed to the given set of attributes whose values must match the given configuration.
+
+If the authorization fails, the user is redirected to `unauthorizedRedirectUrl` where guidance and instructions may be presented. 
+
+The default behavior uses a simple intersection of both sets of service attributes and principal attributes that are resolved. It then authorizes further processing if **any** of the values from this intersection are available to the principal. So for instance, the above configuration notes that:
+
+*In order for an authenticated principal to be granted access to the application whose url matches the `serviceId` above, it should have the attribute `memberOf` whose value must either be `group1` **OR** `group2`. Otherwise, the principal is redirected to `https://unauthorized.example.com`.
+
 ## In `serviceAuthorizationContext.xml`
 
 In `WEB-INF/spring-configuration/serviceAuthorizationContext.xml`
