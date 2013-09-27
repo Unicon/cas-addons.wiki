@@ -33,7 +33,7 @@ If the authorization fails, the user is redirected to `unauthorizedRedirectUrl` 
 
 The default behavior uses a simple intersection of both sets of service attributes and principal attributes that are resolved. It then authorizes further processing if **any** of the values from this intersection are available to the principal. So for instance, the above configuration notes that:
 
-*In order for an authenticated principal to be granted access to the application whose url matches the `serviceId` above, it should have the attribute `memberOf` whose value must either be `group1` **OR** `group2`. Otherwise, the principal is redirected to `https://unauthorized.example.com`.
+*In order for an authenticated principal to be granted access to the application whose url matches the `serviceId` above, it should have the attribute `memberOf` whose value must either be `group1` **OR**  `group2`. Otherwise, the principal is redirected to `https://unauthorized.example.com`.
 
 ## In `serviceAuthorizationContext.xml`
 
