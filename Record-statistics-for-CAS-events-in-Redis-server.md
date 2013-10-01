@@ -38,7 +38,9 @@ In order for this facility to work, one would need to install and start a Redis 
 
     <cas:events-redis-recorder event-type="sso-session-established" redis-connection-factory="jedisConnectionFactory"/>
 
-    <cas:events-redis-recorder event-type="service-ticket-validated" redis-connection-factory="jedisConnectionFactory"/>
+    <cas:events-redis-recorder 
+event-type="service-ticket-validated" 
+redis-connection-factory="jedisConnectionFactory"/>
 
 </beans>
 ```
