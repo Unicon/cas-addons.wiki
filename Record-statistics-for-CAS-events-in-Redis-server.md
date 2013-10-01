@@ -58,6 +58,9 @@ The stats can be accessed in Redis server like so (example of `redis-cli` comman
 redis 127.0.0.1:6379> get cas:sso-sessions-established:2013-10-01
 "6"
 
+redis 127.0.0.1:6379> get cas:sso-sessions-established:2013-09-30
+"2"
+
 redis 127.0.0.1:6379> get cas:st-validated:2013-10-01
 "1"
 ```
