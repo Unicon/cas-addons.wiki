@@ -45,7 +45,7 @@ In order for this facility to work, one would need to install and start a Redis 
 
 ### Usage
 
-The stats can be accessed in Redis server like so (example of redis-cli command line client):
+The stats can be accessed in Redis server like so (example of `redis-cli` command line client):
 
 ```bash
 redis 127.0.0.1:6379> get cas:sso-sessions-established:2013-10-01
@@ -55,4 +55,4 @@ redis 127.0.0.1:6379> get cas:st-validated:2013-10-01
 "1"
 ```
 
-This facility opens up a possibility to easily gather simple stats about CAS events which then could be used to build reporting tools on top of it without requiring writing code for parsing unstructured log files data, etc.
+> This facility opens up a possibility to easily gather simple stats about CAS events which then could be used to build reporting tools on top of it without requiring writing code for parsing unstructured log files data, etc.
