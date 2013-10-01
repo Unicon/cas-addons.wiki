@@ -56,3 +56,4 @@ This is the cas-addons documentation wiki.
 * [Disabling CAS' perf4j facilities](https://github.com/Unicon/cas-addons/wiki/Disable-CAS'-perf4-facilities)
 
 #### Version 1.9 (not released yet)
+* [Recording CAS events stats in Redis server](https://github.com/Unicon/cas-addons/wiki/Record-statistics-for-CAS-events-in-Redis-server)
