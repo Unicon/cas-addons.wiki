@@ -54,3 +54,5 @@ This is the cas-addons documentation wiki.
 
 #### Version 1.8
 * [Disabling CAS' perf4j facilities](https://github.com/Unicon/cas-addons/wiki/Disable-CAS'-perf4-facilities)
+
+#### Version 1.9 (not released yet)
