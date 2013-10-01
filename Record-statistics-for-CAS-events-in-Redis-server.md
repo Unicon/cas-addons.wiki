@@ -1,5 +1,8 @@
 Version `1.9` introduces the facility to record statistics for different CAS events in [Redis server](http://redis.io/) as simple atomic counters values with keys containing dates in `yyyy-MM-dd` format. Currently 2 CAS events are captured and recorded in Redis with daily stat keys - namely `CasSsoSessionEstablishedEvent` with corresponding `cas:sso-sessions-established:{yyyy-MM-dd}` Redis counter key and `CasSsoServiceTicketValidatedEvent` with corresponding `cas:st-validated:{yyyy-MM-dd}` Redis counter key.
 
+
+> This facility opens up a possibility to easily gather simple stats about CAS events which then could be used to build reporting tools on top of it without requiring writing code for parsing unstructured log files data, etc.
+
 In order for this facility to work, one would need to install and start a Redis server.
 
 ### Configuration
@@ -36,11 +39,13 @@ In order for this facility to work, one would need to install and start a Redis 
 
     <bean id="jedisConnectionFactory" class="org.springframework.data.redis.connection.jedis.JedisConnectionFactory"/>
 
-    <cas:events-redis-recorder event-type="sso-session-established" redis-connection-factory="jedisConnectionFactory"/>
+    <cas:events-redis-recorder 
+         event-type="sso-session-established" 
+         redis-connection-factory="jedisConnectionFactory"/>
 
     <cas:events-redis-recorder 
-event-type="service-ticket-validated" 
-redis-connection-factory="jedisConnectionFactory"/>
+         event-type="service-ticket-validated" 
+         redis-connection-factory="jedisConnectionFactory"/>
 
 </beans>
 ```
@@ -56,5 +61,3 @@ redis 127.0.0.1:6379> get cas:sso-sessions-established:2013-10-01
 redis 127.0.0.1:6379> get cas:st-validated:2013-10-01
 "1"
 ```
-
-> This facility opens up a possibility to easily gather simple stats about CAS events which then could be used to build reporting tools on top of it without requiring writing code for parsing unstructured log files data, etc.
