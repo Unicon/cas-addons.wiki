@@ -5,7 +5,7 @@ Example types of users would be staff, faculty, etc and specially when these use
 Since version `1.9` there's a facility in cas-addons that is able to dynamically decide on the login view to be presented, based on a particular `view` url parameter. The value of this parameter may be mapped internally to a given view. If no matches are found, the default cas login view is used.
 
 ## Configuration
-Declare the bean:
+* Declare the bean:
 
 ```xml
 <bean id="casLoginViewSelector" class="net.unicon.cas.addons.response.view.RequestPararameterCasLoginViewSelector" 
@@ -18,3 +18,14 @@ Declare the bean:
 ```
 
 Each view state needs to be separately mapped and constructed in the CAS configuration, much like the default `casLoginView`.
+
+* Adjust the login webflow:
+
+```xml
+<view-state id="viewLoginForm" view="${casLoginViewSelector.selectLoginView(flowRequestContext)}" ...>
+  ...
+</view>
+```
+
+## Custom Selectors
+If you wish to design your own selector that routes the login form based on other methods, simply implement the `CasLoginViewSelector` interface in your Java class and reconfigure the bean appropriately. Extensions should have access to the `RequestContext` of the webflow to make decisions.
