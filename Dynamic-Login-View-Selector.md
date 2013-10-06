@@ -8,5 +8,13 @@ Since version `1.9` there's a facility in cas-addons that is able to dynamically
 Declare the bean:
 
 ```xml
-<bean id="casLoginViewSelector" class="net.unicon.cas.addons.response.view.RequestPararameterCasLoginViewSelector" />
+<bean id="casLoginViewSelector" class="net.unicon.cas.addons.response.view.RequestPararameterCasLoginViewSelector" 
+  p:viewMappings="mappings" />
+
+<util:map id="mappings">
+  <entry key="staff" value="casViewForStaff"/>
+  <entry key="faculty" value="casViewForFaculty"/>
+</util>
 ```
+
+Each view state needs to be separately mapped and constructed in the CAS configuration, much like the default `casLoginView`.
