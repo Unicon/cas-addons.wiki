@@ -58,6 +58,7 @@
 
 </beans>
 ```
+Note: Since version `1.9`, the value of the `config-file` attribute does not have to be file but rather, could be an external URL publicly available.
 
 * To add change notification support:
 ```xml
