@@ -8,7 +8,7 @@ Since version `1.9` there's a facility in cas-addons that is able to dynamically
 * Declare the bean:
 
 ```xml
-<bean id="casLoginViewSelector" class="net.unicon.cas.addons.response.view.RequestPararameterCasLoginViewSelector" 
+<bean id="casLoginViewSelector" class="net.unicon.cas.addons.web.view.RequestPararameterCasLoginViewSelector" 
   p:viewMappings="mappings" />
 
 <util:map id="mappings">
