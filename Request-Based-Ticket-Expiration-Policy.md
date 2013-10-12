@@ -35,7 +35,8 @@ Note: Setting the default policy is optional. If none is set, tickets will alway
 Note: You **SHOULD NOT** change the bean id `grantingTicketExpirationPolicy` as it's expected by CAS.
 
 ## Available functionality
+The following extensions are provided OOTB:
 
-### `IpAddressBasedExpirationPolicyEvaluator`
+* ### `IpAddressBasedExpirationPolicyEvaluator`
 
-### Write your own
+## What about other use cases?
