@@ -4,7 +4,8 @@ Since `1.9`, there is now the ability to define ticket expiration policies that 
 Adjust the `ticketExpirationPolicies.xml` file to match the following:
 
 ```xml
-<bean id="grantingTicketExpirationPolicy" class="net.unicon.cas.addons.ticket.expiration.CompositeTicketGrantingTicketExpirationPolicy"
+<bean id="grantingTicketExpirationPolicy" 
+      class="net.unicon.cas.addons.ticket.expiration.CompositeTicketGrantingTicketExpirationPolicy"
       p:defaultExpirationPolicy-ref="defaultGrantingTicketExpirationPolicy"
       c:evaluators-ref="mapOfEvaluators" />
 
