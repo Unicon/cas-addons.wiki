@@ -43,9 +43,14 @@ An extension of the `TicketExpirationPolicyEvaluator` that is able to determine 
  
 Note: If you prefer to configure the pattern by IPv4 syntax only, add the `-Djava.net.preferIPv4Stack=true` flag to your `JAVA_OPTS` environment variable prior to restarting the container.
 
-```
+```xml
 <bean id="ipAddressEvaluator" class="net.unicon.cas.addons.ticket.expiration.IpAddressBasedExpirationPolicyEvaluator" 
        c:ipPattern="^192\."/>
 ```
 
 ## What about other use cases?
+
+* Extend the `TicketExpirationPolicyEvaluator` to write your own evaluator
+* Configure a ticket expiration policy that would be activated by the evaluator
+* Link the two together in the above map
+* ...and done!
