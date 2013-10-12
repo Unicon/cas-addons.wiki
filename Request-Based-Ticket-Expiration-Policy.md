@@ -16,7 +16,7 @@ Adjust the `ticketExpirationPolicies.xml` file to match the following:
 </util:map>
 
 <bean id="ipAddressEvaluator" class="net.unicon.cas.addons.ticket.expiration.IpAddressBasedExpirationPolicyEvaluator" 
-       c:ipPattern="192\."/>
+       c:ipPattern="^192\."/>
 
 <bean id="anotherGrantingTicketExpirationPolicy" class="org.jasig.cas.ticket.support.TicketGrantingTicketExpirationPolicy"
       p:maxTimeToLiveInSeconds="15000"
@@ -26,6 +26,12 @@ Adjust the `ticketExpirationPolicies.xml` file to match the following:
       p:maxTimeToLiveInSeconds="${tgt.maxTimeToLiveInSeconds:28800}"
       p:timeToKillInSeconds="${tgt.timeToKillInSeconds:7200}"/>
 ```
+
+The bulk of the work is done by `CompositeTicketGrantingTicketExpirationPolicy` that receives a map of evaluators linked to expiration policies. Evaluators are components that decide how the linked expiration policy is to be selected based on particular attributes of the request. `CompositeTicketGrantingTicketExpirationPolicy` will enumerate this map, invoking each evaluator to examine the request. If the current looping evaluator decides that the request is satisfactory, `CompositeTicketGrantingTicketExpirationPolicy` will locate the mapped expiration policy to decide the fate of the ticket.
+
+For instance, the above configuration indicates that if the IP address of the incoming request matches the pattern begins with `192`, then the expiration policy that is explained by `anotherGrantingTicketExpirationPolicy` will be used. Otherwise the default `defaultGrantingTicketExpirationPolicy` will be used.
+
+Note: Setting the default policy is optional. If none is set, tickets will always be considered expired.
 
 ## Available functionality
 
