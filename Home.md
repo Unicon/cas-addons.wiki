@@ -20,7 +20,7 @@ This is the cas-addons documentation wiki.
 * [MongoDB Services Registry](https://github.com/Unicon/cas-addons/wiki/Configuring MongoDb Service Registry)
 
 #### Version 1.0.2
-* [ShiroHashServicePasswordEncoder](https://github.com/Unicon/cas-addons/wiki/Configuring ShiroHashServicePasswordEncoder)
+* [Shiro Password Encoder](https://github.com/Unicon/cas-addons/wiki/Configuring ShiroHashServicePasswordEncoder)
 
 #### Version 1.0.4
 * [[Active SSO Sessions Report]]
