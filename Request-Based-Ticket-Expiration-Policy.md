@@ -32,6 +32,7 @@ The bulk of the work is done by `CompositeTicketGrantingTicketExpirationPolicy` 
 For instance, the above configuration indicates that if the IP address of the incoming request matches the pattern begins with `192`, then the expiration policy that is explained by `anotherGrantingTicketExpirationPolicy` will be used. Otherwise the default `defaultGrantingTicketExpirationPolicy` will be used.
 
 Note: Setting the default policy is optional. If none is set, tickets will always be considered expired.
+Note: You **SHOULD NOT** change the bean id `grantingTicketExpirationPolicy` as it's expected by CAS.
 
 ## Available functionality
 
