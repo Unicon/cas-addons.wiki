@@ -34,7 +34,7 @@ For instance, the above configuration indicates that if the IP address of the in
 Note: Setting the default policy is optional. If none is set, tickets will always be considered expired.
 Note: You **SHOULD NOT** change the bean id `grantingTicketExpirationPolicy` as it's expected by CAS.
 
-## Available functionality
+## Available evaluators
 The following extensions are provided OOTB:
 
 * `IpAddressBasedExpirationPolicyEvaluator`
