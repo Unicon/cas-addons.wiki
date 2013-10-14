@@ -35,11 +35,11 @@ Note: Setting the default policy is optional. If none is set, tickets will alway
 Note: You **SHOULD NOT** change the bean id `grantingTicketExpirationPolicy` as it's expected by CAS.
 
 ## Available evaluators
-The following extensions are provided OOTB:
+The following implementations are provided OOTB:
 
 * `IpAddressBasedExpirationPolicyEvaluator`
 
-An extension of the `TicketExpirationPolicyEvaluator` that is able to determine whether the remote address of the incoming request matches a particular IP pattern. The pattern may be specified as a regular expression that is compiled and run against the remote address. The value of the remote IP address may be provided via IPv6 or IPv4 syntax depending on container configuration.
+An implementation of the `TicketExpirationPolicyEvaluator` that is able to determine whether the remote address of the incoming request matches a particular IP pattern. The pattern may be specified as a regular expression that is compiled and run against the remote address. The value of the remote IP address may be provided via IPv6 or IPv4 syntax depending on container configuration.
  
 Note: If you prefer to configure the pattern by IPv4 syntax only, add the `-Djava.net.preferIPv4Stack=true` flag to your `JAVA_OPTS` environment variable prior to restarting the container.
 
@@ -50,7 +50,7 @@ Note: If you prefer to configure the pattern by IPv4 syntax only, add the `-Djav
 
 ## What about other use cases?
 
-* Extend the `TicketExpirationPolicyEvaluator` to write your own evaluator
+* Implement the `TicketExpirationPolicyEvaluator` to write your own evaluator
 * Configure a ticket expiration policy that would be activated by the evaluator
 * Link the two together in the above map
 * ...and done!
