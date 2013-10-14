@@ -9,7 +9,7 @@ Since version `1.9` there's a facility in cas-addons that is able to dynamically
 
 ```xml
 <bean id="casLoginViewSelector" class="net.unicon.cas.addons.web.view.RequestPararameterCasLoginViewSelector" 
-  p:viewMappings="mappings" />
+  p:viewMappings-ref="mappings" />
 
 <util:map id="mappings">
   <entry key="staff" value="casViewForStaff"/>
