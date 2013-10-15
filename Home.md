@@ -59,3 +59,4 @@ This is the cas-addons documentation wiki.
 * [Recording CAS events stats in Redis server](https://github.com/Unicon/cas-addons/wiki/Record-statistics-for-CAS-events-in-Redis-server)
 * [Dynamic Login View Selector](https://github.com/Unicon/cas-addons/wiki/Dynamic-Login-View-Selector)
 * [Request Based Ticket Expiration Policy](https://github.com/Unicon/cas-addons/wiki/Request-Based-Ticket-Expiration-Policy)
+* [Hazelcast Ticket Registry](https://github.com/Unicon/cas-addons/wiki/Configuring-HazelcastTicketRegistry)
