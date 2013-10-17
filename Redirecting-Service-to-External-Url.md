@@ -15,6 +15,8 @@ Note: This feature requires that you adopt and deploy the [JSON Service Registry
   </bean>
 ```
 
+Note: the `redirectionAdvisor` property that is in the above example configured by an instance of `InMemoryServiceRedirectionByClientIpAddressAdvisor` is the component that decides whether a redirect is required. It makes decisions based off of the client remote address, port, service and the redirect url and keeps a record of previously made decisions in memory only. If you wish augment this behavior and keep track of user state, implement the `ServiceRedirectionAdvisor` in a new Java class and define your custom behavior there.
+
 * Modify your JSON service registry configuration file to add the new redirect url:
 
 ```json
