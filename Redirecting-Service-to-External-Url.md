@@ -2,6 +2,7 @@ In certain use cases, it is desirable to intercept an authentication request fro
 
 As of `1.9`, there now exists a `ServiceRedirectionAction` that is able to make decisions about whether or not a service redirect/interrupt is needed. The component is also able to remember the decision made for future requests such that once returned, the client would be able to resume and not be redirected again to the external url.
 
+Note: This feature requires that you adopt and deploy the [JSON Service Registry](https://github.com/Unicon/cas-addons/wiki/Configuring%20JSON%20Service%20Registry)
 ## Configuration
 
 * Add the bean to your `cas-servlet.xml` file:
@@ -28,4 +29,20 @@ As of `1.9`, there now exists a `ServiceRedirectionAction` that is able to make 
     }
   }]
 }
+```
+
+* Modify the `login-webflow.xml` as such:
+
+```xml
+<action-state id="generateLoginTicket">
+    <evaluate expression="serviceRedirectionCheck"/>
+    <transition on="success" to="generateLoginTicketInternal"/>
+    <transition on="yes" to="redirectToExternalUrl"/>
+</action-state>
+<end-state id="redirectToExternalUrl" view="externalRedirect:${requestScope.redirectToUrl}" />
+
+<action-state id="generateLoginTicketInternal">
+    <evaluate expression="generateLoginTicketAction.generate(flowRequestContext)" />
+	<transition on="generated" to="viewLoginForm" />
+</action-state>
 ```
