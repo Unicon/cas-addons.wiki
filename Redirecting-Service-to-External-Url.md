@@ -4,8 +4,7 @@ As of `1.9`, there now exists a `ServiceRedirectionAction` that is able to make 
 
 ## Configuration
 
-* `cas-servlet.xml`:
-
+* Add the bean to your `cas-servlet.xml` file:
 ```xml
   <bean id="serviceRedirectionCheck" class="net.unicon.cas.addons.web.flow.ServiceRedirectionAction"
       c:servicesManager-ref="servicesManager">
@@ -13,4 +12,20 @@ As of `1.9`, there now exists a `ServiceRedirectionAction` that is able to make 
         <bean class="net.unicon.cas.addons.web.flow.InMemoryServiceRedirectionByClientIpAddressAdvisor" />
       </property>
   </bean>
+```
+
+* Modify your JSON service registry configuration file to add the new redirect url:
+
+```json
+{
+  "services" : [ {
+    "id" : 1,
+    "description" : "Test Http/Https Services",
+    "serviceId" : "^(https?)://.*",
+    "name" : "Http/Https Services",
+    "extraAttributes" : {
+      "redirectToUrl": "http://www.yahoo.com"
+    }
+  }]
+}
 ```
