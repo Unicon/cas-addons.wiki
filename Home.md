@@ -60,3 +60,4 @@ This is the cas-addons documentation wiki.
 * [Dynamic Login View Selector](https://github.com/Unicon/cas-addons/wiki/Dynamic-Login-View-Selector)
 * [Request Based Ticket Expiration Policy](https://github.com/Unicon/cas-addons/wiki/Request-Based-Ticket-Expiration-Policy)
 * [Hazelcast Ticket Registry](https://github.com/Unicon/cas-addons/wiki/Configuring-HazelcastTicketRegistry)
+* [Redirecting Service to External Url](https://github.com/Unicon/cas-addons/wiki/Redirecting-Service-to-External-Url)
