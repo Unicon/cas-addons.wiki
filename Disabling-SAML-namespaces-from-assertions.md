@@ -24,6 +24,6 @@ Modify CAS with the following changes:
 
 In `src/main/webapp/WEB-INF/classes/protocol_views.properties`, change the SAML Views to match this instead:
 
-```
+```properties
 casSamlServiceSuccessView.(class)=net.unicon.cas.addons.response.view.saml.Saml10SuccessResponseView
 ```
