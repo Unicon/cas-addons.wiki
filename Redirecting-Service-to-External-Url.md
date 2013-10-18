@@ -3,21 +3,10 @@ In certain use cases, it is desirable to intercept an authentication request fro
 As of `1.9`, there now exists a `ServiceRedirectionAction` that is able to make decisions about whether or not a service redirect/interrupt is needed. The component is also able to remember the decision made for future requests such that once returned, the client would be able to resume and not be redirected again to the external url.
 
 Note: This feature requires that you adopt and deploy the [JSON Service Registry](https://github.com/Unicon/cas-addons/wiki/Configuring%20JSON%20Service%20Registry)
+
 ## Configuration
 
-* Add the bean to your `cas-servlet.xml` file:
-```xml
-  <bean id="serviceRedirectionCheck" class="net.unicon.cas.addons.web.flow.ServiceRedirectionAction"
-      c:servicesManager-ref="servicesManager">
-      <property name="redirectionAdvisor">
-        <bean class="net.unicon.cas.addons.web.flow.InMemoryServiceRedirectionByClientIpAddressAdvisor" />
-      </property>
-  </bean>
-```
-
-Note: the `redirectionAdvisor` property that is in the above example configured by an instance of `InMemoryServiceRedirectionByClientIpAddressAdvisor` is the component that decides whether a redirect is required. It makes decisions based off of the client remote address, port, service and the redirect url and keeps a record of previously made decisions in memory only. If you wish augment this behavior and keep track of user state, implement the `ServiceRedirectionAdvisor` in a new Java class and define your custom behavior there.
-
-Alternatively, one could use a custom XML configuration element to define the redirection action bean like this:
+* Add the bean to your `cas-servlet.xml` file using custom XML configuration element:
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -32,7 +21,7 @@ Alternatively, one could use a custom XML configuration element to define the re
 </beans>
 ```
 
-this will define a service redirection action bean with a bean id of `serviceRedirectionCheck` and a `InMemoryServiceRedirectionByClientIpAddressAdvisor` as its `ServiceRedirectionAdvisor`. To inject a different implementation of `ServiceRedirectionAdvisor`, use this form:
+This will create a service redirection action bean with a bean id of `serviceRedirectionCheck` and a `InMemoryServiceRedirectionByClientIpAddressAdvisor` as its `ServiceRedirectionAdvisor`. `InMemoryServiceRedirectionByClientIpAddressAdvisor` is the component that decides whether a redirect is required. It makes decisions based off of the client remote address, port, service and the redirect url and keeps a record of previously made decisions in memory only. If you wish augment this behavior and keep track of user state, implement the `ServiceRedirectionAdvisor` in a new Java class and define your custom behavior there. To inject your custom implementation of `ServiceRedirectionAdvisor`, use this form:
 
 ```xml
 <cas:service-redirection-action redirection-advisor="myAdvisor"/>
