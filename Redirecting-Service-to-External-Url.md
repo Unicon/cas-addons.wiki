@@ -17,6 +17,29 @@ Note: This feature requires that you adopt and deploy the [JSON Service Registry
 
 Note: the `redirectionAdvisor` property that is in the above example configured by an instance of `InMemoryServiceRedirectionByClientIpAddressAdvisor` is the component that decides whether a redirect is required. It makes decisions based off of the client remote address, port, service and the redirect url and keeps a record of previously made decisions in memory only. If you wish augment this behavior and keep track of user state, implement the `ServiceRedirectionAdvisor` in a new Java class and define your custom behavior there.
 
+Alternatively, one could use a custom XML configuration element to define the redirection action bean like this:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"              
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd       
+       http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
+
+   <cas:service-redirection-action/>
+
+</beans>
+```
+
+this will define a service redirection action bean with a bean id of `serviceRedirectionCheck` and a `InMemoryServiceRedirectionByClientIpAddressAdvisor` as its `ServiceRedirectionAdvisor`. To inject a different implementation of `ServiceRedirectionAdvisor`, use this form:
+
+```xml
+<cas:service-redirection-action redirection-advisor="myAdvisor"/>
+```
+
+where `myAdvisor` is the bean id of the custom advisor bean.
+
 * Modify your JSON service registry configuration file to add the new redirect url:
 
 ```json
