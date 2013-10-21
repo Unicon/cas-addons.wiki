@@ -29,7 +29,7 @@ This will create a service redirection action bean with a bean id of `serviceRed
 
 where `myAdvisor` is the bean id of the custom advisor bean.
 
-* Modify your JSON service registry configuration file to add the new redirect url:
+* Modify your JSON service registry configuration file to add the new `redirectToUrl` attribute in the `extraAttributes` map:
 
 ```json
 {
