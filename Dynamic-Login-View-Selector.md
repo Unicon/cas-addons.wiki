@@ -5,16 +5,42 @@ Example types of users would be staff, faculty, etc and specially when these use
 Since version `1.9` there's a facility in cas-addons that is able to dynamically decide on the login view to be presented, based on a particular `view` url parameter. The value of this parameter may be mapped internally to a given view. If no matches are found, the default cas login view is used.
 
 ## Configuration
-* Declare the bean:
+* Declare the bean using custom XML schema element:
 
 ```xml
-<bean id="casLoginViewSelector" class="net.unicon.cas.addons.web.view.RequestPararameterCasLoginViewSelector" 
-  p:viewMappings-ref="mappings" />
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"              
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd       
+       http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
 
-<util:map id="mappings">
-  <entry key="staff" value="casViewForStaff"/>
-  <entry key="faculty" value="casViewForFaculty"/>
-</util>
+   <cas:request-param-login-view-selector>
+        <cas:login-view param="staff" view="casViewForStaff"/>
+        <cas:login-view param="faculty" view="casViewForFaculty"/>
+    </cas:request-param-login-view-selector>
+
+</beans>
+```
+
+This will create a bean with `casLoginViewSelector` id, target request parameter name `view`, default view name `casLoginView` and a map of `view` request parameter values to custom login view names.
+
+If you wish to change the request parameter name and/or default login view, use this form:
+
+```xml
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"              
+       xmlns:cas="http://unicon.net/schema/cas"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd       
+       http://unicon.net/schema/cas http://unicon.net/schema/cas/cas-addons.xsd">
+
+   <cas:request-param-login-view-selector parameter-name="customViewParam" default-view="customCasLoginView">
+        <cas:login-view param="staff" view="casViewForStaff"/>
+        <cas:login-view param="faculty" view="casViewForFaculty"/>
+    </cas:request-param-login-view-selector>
+
+</beans>
 ```
 
 Each view state needs to be separately mapped and constructed in the CAS configuration, much like the default `casLoginView`.
