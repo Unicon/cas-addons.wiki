@@ -50,7 +50,7 @@
                            http://unicon.net/schema/cas
                            http://unicon.net/schema/cas/cas-addons.xsd">
     
-    <!-- This definition uses the default config file location of /etc/cas/registeredServices.conf --> 
+    <!-- This definition uses the default config file location of /etc/cas/servicesRegistry.conf --> 
     <cas:json-services-registry/>
 
     <!-- Use this form to configure with different config file location -->
@@ -126,7 +126,7 @@ To create `ReadWriteJsonServiceRegistryDao` bean, simply add `read-write="true"`
                            http://unicon.net/schema/cas
                            http://unicon.net/schema/cas/cas-addons.xsd">
     
-    <!-- This definition uses the default config file location of /etc/cas/registeredServices.conf --> 
+    <!-- This definition uses the default config file location of /etc/cas/servicesRegistry.conf --> 
     <cas:json-services-registry read-write="true"/>
 
     <!-- Use this form to configure with different config file location -->
