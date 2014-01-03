@@ -1,7 +1,7 @@
 Since version `1.6` there is a custom XML element in cas-addons XML schema and a corresponding bean definition parser for configuring CAS' `AcceptUsersAuthenticationHandler`. The "raw" bean definition looks like this:
 
 ```xml
-<bean id="acceptUsersAuthnHandler class="org.jasig.cas.adaptors.generic.AcceptUsersAuthenticationHandler">
+<bean id="acceptUsersAuthnHandler" class="org.jasig.cas.adaptors.generic.AcceptUsersAuthenticationHandler">
         <property name="users">
             <map>
                 <entry key="user1" value="pass1"/>
