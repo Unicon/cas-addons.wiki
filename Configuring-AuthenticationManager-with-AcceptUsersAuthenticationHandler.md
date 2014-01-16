@@ -14,5 +14,5 @@ version `1.10` introduces an ability to inject an attribute repository bean refe
 ```xml
 <cas:authentication-manager-with-accept-users-handler attribute-repository-for-principal-resolver="attributeRepository">
         <cas:user name="u1" password="p1"/>
-    </cas:authentication-manager-with-accept-users-handler>
+</cas:authentication-manager-with-accept-users-handler>
 ```
