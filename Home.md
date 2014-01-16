@@ -61,3 +61,8 @@ This is the cas-addons documentation wiki.
 * [Request Based Ticket Expiration Policy](https://github.com/Unicon/cas-addons/wiki/Request-Based-Ticket-Expiration-Policy)
 * [Hazelcast Ticket Registry](https://github.com/Unicon/cas-addons/wiki/Configuring-HazelcastTicketRegistry)
 * [Redirecting Service to External Url](https://github.com/Unicon/cas-addons/wiki/Redirecting-Service-to-External-Url)
+
+#### Version 1.10
+* [bind-ldap-authentication-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-BindLdapAuthenticationHandler-with-a-custom-XML-element#in-version-110)
+* [authentication-manager-with-bind-ldap-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-BindLdapAuthenticationHandler#in-version-110)
+* [authentication-manager-with-accept-users-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-AcceptUsersAuthenticationHandler#in-version-110)
