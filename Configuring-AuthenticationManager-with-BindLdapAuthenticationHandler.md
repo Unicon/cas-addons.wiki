@@ -36,7 +36,7 @@ Version `1.10` introduces an ability to inject an attribute repository bean refe
     attribute-repository-for-principal-resolver="attributeRepository"/>
 ```
 
-Version `1.10` also adds a way to expose the internally created `LdapContextSource` bean to the parent application context so it could be injected into other beans that require it, for example an attribute repository that uses LDAP directory, etc. This is do by means of the new `expose-context-source-bean-as` attribute like so:
+Version `1.10` also adds a way to expose the internally created `LdapContextSource` bean to the parent application context so it could be injected into other beans that require it, for example an attribute repository that uses LDAP directory, etc. This is done by means of the new `expose-context-source-bean-as` attribute like so:
 
 ```xml
 <cas:authentication-manager-with-bind-ldap-handler
