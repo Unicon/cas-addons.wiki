@@ -9,7 +9,7 @@ To configure an `AuthenticationManager` with all the default components and `Acc
 
 ### In version 1.10 
 
-version `1.10` introduces an ability to inject an attribute repository bean reference into an internally created `UsernamePasswordCredentialsToPrincipalResolver` by using a new optional `attribute-repository-for-principal-resolver` attribute like so:
+Version `1.10` introduces an ability to inject an attribute repository bean reference into an internally created `UsernamePasswordCredentialsToPrincipalResolver` by using a new optional `attribute-repository-for-principal-resolver` attribute like so:
 
 ```xml
 <cas:authentication-manager-with-accept-users-handler attribute-repository-for-principal-resolver="attributeRepository">
