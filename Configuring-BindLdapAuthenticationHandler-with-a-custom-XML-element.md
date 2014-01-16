@@ -56,7 +56,7 @@ A complete configuration with all the attributes and ldap environment properties
 
 ### In version 1.10 
 
-Version `1.10` introduces an ability to inject an attribute repository bean reference into an internally created `UsernamePasswordCredentialsToPrincipalResolver` by using a new optional `attribute-repository-for-principal-resolver` attribute like so:
+Version `1.10` adds the ability to expose the internally created `LdapContextSource` bean to the parent application context so it could be injected into other beans that require it, for example an attribute repository that uses LDAP directory, etc. This is done by means of the new `expose-context-source-bean-as` attribute like so:
 
 ```xml
 <cas:bind-ldap-authentication-handler id="ldapAuthnHandler"
