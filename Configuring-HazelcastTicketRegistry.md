@@ -13,7 +13,7 @@ Configure the `HazelcastInstance` bean as well as `HazelcastTicketRegistry` bean
        xsi:schemaLocation="http://www.springframework.org/schema/beans
                            http://www.springframework.org/schema/beans/spring-beans.xsd
                            http://www.hazelcast.com/schema/spring
-                           http://www.hazelcast.com/schema/spring/hazelcast-spring-3.0.xsd
+                           http://www.hazelcast.com/schema/spring/hazelcast-spring-3.1.xsd
                            http://unicon.net/schema/cas
                            http://unicon.net/schema/cas/cas-addons.xsd">
 
