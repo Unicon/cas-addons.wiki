@@ -66,3 +66,9 @@ This is the cas-addons documentation wiki.
 * [bind-ldap-authentication-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-BindLdapAuthenticationHandler-with-a-custom-XML-element#in-version-110)
 * [authentication-manager-with-bind-ldap-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-BindLdapAuthenticationHandler#in-version-110)
 * [authentication-manager-with-accept-users-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-AcceptUsersAuthenticationHandler#in-version-110)
+
+#### Version 1.11
+(Hazelcast version dependency updated)
+
+#### Version 1.11.1
+(CAS Serve Core version dependency updated)
