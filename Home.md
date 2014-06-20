@@ -71,4 +71,4 @@ This is the cas-addons documentation wiki.
 (Hazelcast version dependency updated)
 
 #### Version 1.11.1
-(CAS Serve Core version dependency updated)
+(CAS Server Core version dependency updated)
