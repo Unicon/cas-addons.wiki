@@ -130,7 +130,7 @@ To create `ReadWriteJsonServiceRegistryDao` bean, simply add `read-write="true"`
     <cas:json-services-registry read-write="true"/>
 
     <!-- Use this form to configure with different config file location -->
-    <!-- <cas:readwrite-json-services-registry read-write="true" config-file="file:/opt/cas/otherConfigFile.json"/> -->
+    <!-- <cas:json-services-registry read-write="true" config-file="file:/opt/cas/otherConfigFile.json"/> -->
 
 </beans>
 ```
