@@ -21,22 +21,29 @@ Configure the `HazelcastInstance` bean as well as `HazelcastTicketRegistry` bean
     <hz:hazelcast id="hazelcast">
         <hz:config>
             <hz:properties>
-                <hz:property name="hazelcast.logging.type">slf4j</hz:property>
+                <hz:property name="hazelcast.logging.type">slf4j</hz:property>                
+                <hz:property name="hazelcast.max.no.heartbeat.seconds">5</hz:property>
             </hz:properties>
             <hz:network port="5701" port-auto-increment="true">
                 <hz:join>
                     <hz:multicast enabled="false"/>
                     <hz:tcp-ip enabled="true">
-                        <hz:members>node1.example.org, node2.example.org</hz:members>
+                        <hz:members>${hz.cluster.members:localhost}</hz:members>
                     </hz:tcp-ip>
                 </hz:join>
             </hz:network>
+            <hz:map name="tickets"
+                            max-idle-seconds="${tgt.timeToKillInSeconds:7200}"
+                            max-size-policy="USED_HEAP_PERCENTAGE"
+                            max-size="85"
+                            eviction-policy="LRU"
+                            eviction-percentage="10"/>
         </hz:config>
     </hz:hazelcast>
 
     <cas:hazelcast-ticket-registry hazelcast-instance="hazelcast"
-                                   tgt-entries-ttl-seconds="${tgt.maxTimeToLiveInSeconds}"
-                                   st-entries-ttl-seconds="${st.timeToKillInSeconds}"/>
+                                   tgt-entries-ttl-seconds="${tgt.maxTimeToLiveInSeconds:28800}"
+                                   st-entries-ttl-seconds="${st.timeToKillInSeconds:10}"/>
 
 </beans>
 ```
