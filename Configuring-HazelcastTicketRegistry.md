@@ -48,4 +48,12 @@ Configure the `HazelcastInstance` bean as well as `HazelcastTicketRegistry` bean
 </beans>
 ```
 
+Add **ALL** the cluster member nodes (comma-separated hostnames or ip addresses) in `hz.cluster.members` property of the externalized `cas.properties` file (distributed on all the participated CAS nodes):
+
+```java
+hz.cluster.members=cas1.example.com,cas2.example.com
+```
+
+
+
 For further details about Hazelcast features and configuration options refer to the [Hazelcast documentation](http://hazelcast.org/docs/latest/manual/html/index.html)
