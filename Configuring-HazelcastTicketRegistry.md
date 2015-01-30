@@ -4,7 +4,7 @@ Hazelcast will evenly distribute the Map's data among all the members of a clust
 
 ### Configuration
 
-Configure the `HazelcastInstance` bean as well as `HazelcastTicketRegistry` bean using Hazelcast and cas-addons custom XML schema elements. Sample configuration:
+Configure the `HazelcastInstance` bean as well as `HazelcastTicketRegistry` bean using Hazelcast and cas-addons custom XML schema elements in `WEB-INF/spring-configuration/ticketRegistry.xml` Sample configuration:
 
 ```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
