@@ -72,3 +72,6 @@ This is the cas-addons documentation wiki.
 
 #### Version 1.11.1
 (CAS Server Core version dependency updated)
+
+### Version 1.14
+Major dependencies versions bump
