@@ -1,6 +1,6 @@
 In response to `/samlValidate` requests, the CAS 3.5 release line produces SAML assertions that, when marshalized to XML, are namespaced with `saml1` and `samlp` as the example below demonstrates:
 
-```
+```xml
 <saml1p:Response xmlns:saml1p="urn:oasis:names:tc:SAML:1.0:protocol" 
                  IssueInstant="2013-07-31T18:20:33.499Z" MajorVersion="1" MinorVersion="1" 
                  Recipient="UNKNOWN" ResponseID="_d8ef8678d0e88699bed29ab60925e134">
