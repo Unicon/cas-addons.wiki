@@ -67,7 +67,7 @@ This is the cas-addons documentation wiki.
 * [authentication-manager-with-bind-ldap-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-BindLdapAuthenticationHandler#in-version-110)
 * [authentication-manager-with-accept-users-handler improvements](https://github.com/Unicon/cas-addons/wiki/Configuring-AuthenticationManager-with-AcceptUsersAuthenticationHandler#in-version-110)
 
-#### Version 1.11
+#### Version 1.11, 1.12, 1.13, 1.15
 (Hazelcast version dependency updated)
 
 #### Version 1.11.1
@@ -80,4 +80,4 @@ Major dependencies versions bump
 The TGT id property is now available in `AbstractCasSsoEvent`
 
 #### Version 1.16
-[default-test-authentication-manager improvement](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace#in-version-116)
+* [default-test-authentication-manager improvement](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace#in-version-116)
