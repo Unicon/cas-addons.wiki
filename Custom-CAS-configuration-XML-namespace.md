@@ -188,6 +188,15 @@ This is equivalent of the following standard Spring bean declaration:
     </bean>
 ```
 
+#### In version 1.16
+
+Version `1.16` introduces an ability to inject an attribute repository bean reference into an internally created `UsernamePasswordCredentialsToPrincipalResolver` by using a new optional `attribute-repository-for-principal-resolver` attribute like so:
+
+```xml
+<cas:default-test-authentication-manager attribute-repository-for-principal-resolver="attributeRepository"/>
+        
+```
+
 ## Example config
 
 The example config files utilizing this namespace could be found in Unicon's reference implementation of CAS war overlay:
