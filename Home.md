@@ -73,5 +73,11 @@ This is the cas-addons documentation wiki.
 #### Version 1.11.1
 (CAS Server Core version dependency updated)
 
-### Version 1.14
+#### Version 1.14
 Major dependencies versions bump
+
+#### Version 1.15
+The TGT id property is now available in `AbstractCasSsoEvent`
+
+#### Version 1.16
+[default-test-authentication-manager improvement](https://github.com/Unicon/cas-addons/wiki/Custom-CAS-configuration-XML-namespace#in-version-116)
